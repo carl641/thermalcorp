@@ -196,3 +196,13 @@
     .tc-poster-actions { flex-direction: column; }
     .tc-poster-actions .tc-btn, .tc-poster-actions .tc-btn-plain { justify-content: center; }
   }
+
+/* Linked cards (product, industry and resource tiles are all links) */
+.tc-content a.tc-product, .tc-content a.tc-industry, .tc-content a.tc-resource { color: var(--tc-ink); text-decoration: none; }
+.tc-content a.tc-industry .tc-industry-img img { transition: transform 300ms ease; }
+.tc-content a.tc-industry:hover .tc-industry-img img { transform: scale(1.04); }
+.tc-content .tc-industry-img { overflow: hidden; }
+.tc-content a.tc-industry:hover .tc-industry-name,
+.tc-content a.tc-resource:hover .tc-resource-title { color: var(--tc-red); }
+.tc-content a.tc-resource:hover .tc-resource-cta { color: var(--tc-red); }
+.tc-content a:focus-visible { outline: 3px solid var(--tc-red); outline-offset: 4px; }
