@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Form &#8211; My WordPress</title>
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/header.css">
+  <link rel="stylesheet" href="/assets/css/order-form.css">
+</head>
+<body>
+  <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="tc-site-header" id="tc-header">
+  <div class="tc-util-bar">
+    <strong>MADE IN THE USA · SINCE 1969</strong>
+    <div class="tc-util-right">
+      <span>sales@thermalcorp.com</span>
+      <strong>(800) 633-2962</strong>
+      <span class="tc-util-badge">SINCE 1969</span>
+    </div>
+  </div>
+
+  <div class="tc-main-bar">
+    <a class="tc-brand" href="/">
+      <img src="/images/2026-Thermal-Corporation-Logo-2-1.png" alt="Thermal Corporation">
+    </a>
+
+    <div class="tc-nav-scroll" id="tc-mobile-menu">
+      <nav class="tc-nav-items" aria-label="Main">
+
+        <!-- PRODUCTS
+             Removed: Finned Strip Heaters, Spring Bands, Immersion & Process,
+             Nozzle Band Heaters, Temperature Controllers. -->
+        <div class="tc-nav-group" data-menu="products">
+          <a class="tc-nav-item" href="/products/">Products</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-products" aria-label="Show Products menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-products">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Band Heaters</div>
+              <div class="tc-mega-links">
+                <a href="/mica-band-heaters/">Mica Band Heaters</a>
+                <a href="/ceramic-band-heaters/">Ceramic Band Heaters</a>
+                <a href="/rectangular-band-heaters/">Rectangular Band Heaters</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/strip-heaters/">Strip Heaters</a>
+              <a class="tc-mega-kicker" href="/cartridge-heaters/">Cartridge Heaters</a>
+              <div class="tc-mega-kicker" style="margin-top:8px">Sensing &amp; Control</div>
+              <div class="tc-mega-links">
+                <a href="/thermocouples-rtds/">Thermocouples &amp; RTDs</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/accessories/">Heating Accessories</a>
+            </div>
+            <div class="tc-mega-feature tc-red">
+              <div class="tc-kicker">Fastest route</div>
+              <div class="tc-headline">Know the part number? Quote it in a minute.</div>
+              <a class="tc-btn-flame tc-on-red" href="/quote">Start a Quote
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESOURCES — How to Order links point to sections on the
+             ordering page. Change /how-to-order/ if that page uses a different slug. -->
+        <div class="tc-nav-group" data-menu="resources">
+          <a class="tc-nav-item" href="/resources">Resources</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-resources" aria-label="Show Resources menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-resources">
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/how-to-order/">How to Order &rarr;</a>
+              <div class="tc-mega-links">
+                <a href="/how-to-order/#how-to-place-an-order">How to Place an Order</a>
+                <a href="/files/Thermal-Credit-Application.pdf" target="_blank" rel="noopener">Credit Application <span class="tc-file-tag">PDF</span></a>
+                <a href="/how-to-order/#faq">FAQ</a>
+                <a href="/how-to-order/#terms-and-conditions">Terms &amp; Conditions</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Technical References</div>
+              <div class="tc-mega-links">
+                <a href="/sizing-watt-density/">Sizing &amp; Watt Density</a>
+                <a href="/termination-lead-options/">Termination &amp; Lead Options</a>
+                <a href="/thermocouple-rtd-reference/">Thermocouple &amp; RTD Reference</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Downloads &amp; Articles</div>
+              <div class="tc-mega-links">
+                <a href="#">Product Catalog</a>
+                <a href="#">Articles and Videos</a>
+                <a href="#">Request a physical copy of our product catalog</a>
+              </div>
+            </div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Most downloaded</div>
+              <div class="tc-headline">Product Catalog</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="tc-nav-group" data-menu="company">
+          <a class="tc-nav-item" href="/company">Company</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-company" aria-label="Show Company menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-company">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">About</div>
+              <div class="tc-mega-links">
+                <a href="/about">About Us</a>
+                <a href="#">Leave Feedback</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Industries We Serve</div>
+              <div class="tc-mega-links">
+                <a href="/industries#plastics">Plastics</a>
+                <a href="/industries#packaging-converting">Packaging &amp; Converting</a>
+                <a href="/industries#foundry-refractory-heat-treat">Foundry, Refractory &amp; Heat Treat</a>
+                <a href="/industries#food-processing">Food Processing</a>
+                <a href="/industries#rubber-composites">Rubber &amp; Composites</a>
+                <a href="/industries#aerospace-defense">Aerospace &amp; Defense</a>
+              </div>
+            </div>
+            <div class="tc-mega-col"></div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Talk to us</div>
+              <div style="font-size:15px; line-height:1.5">Nationwide shipping<br>sales@thermalcorp.com</div>
+              <div style="font-size:15px; font-weight:700">(800) 633-2962</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="tc-nav-item" href="/blog">Blog</a>
+        <a class="tc-nav-item" href="/contact">Contact</a>
+      </nav>
+
+      <!-- Mobile drawer footer (hidden on desktop) -->
+      <div class="tc-drawer-foot">
+        <div class="tc-kicker">Talk to an engineer</div>
+        <a class="tc-drawer-phone" href="tel:+18006332962">(800) 633-2962</a>
+        <a class="tc-drawer-email" href="mailto:sales@thermalcorp.com">sales@thermalcorp.com</a>
+        <a class="tc-btn-flame" href="/quote">Request a Quote
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="tc-bar-right">
+      <div class="tc-phone-block">
+        <div class="tc-label">Talk to an engineer</div>
+        <div class="tc-number">(800) 633-2962</div>
+      </div>
+      <a class="tc-btn-flame" href="/quote" aria-label="Request a Quote">
+        <span class="tc-btn-label">Request a Quote</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="flex-shrink:0" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <button class="tc-menu-toggle" type="button" aria-expanded="false" aria-controls="tc-mobile-menu" aria-label="Open menu">
+        <span class="tc-burger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="content">
+<title>Thermal Corporation Order Form</title>
+<!-- Thermal Corporation order form — embed-safe build for WordPress / Elementor.
+     Everything is scoped to #tco-order: no body/html/* rules, all classes prefixed tco-, all CSS variables prefixed --tco-,
+     script wrapped in an IIFE with DOM lookups scoped to the wrapper. Drop this whole block into an HTML widget.
+     If your theme already loads Barlow / Barlow Condensed / JetBrains Mono, delete the Google Fonts link below. -->
+<div id="tco-order">
+<div class="tco-heat"></div>
+<div class="tco-wrap">
+  <header class="tco-top">
+    <div class="tco-brand">
+      <div class="tco-wordmark">Thermal <span>Corporation</span></div>
+      <div class="tco-brand-sub">Industrial heaters, sensors and controls · Made in the USA since 1969</div>
+      <div class="tco-brand-contact"><b>800-633-2962</b> <span>sales@thermalcorp.com</span> <span>1264 Slaughter Road, Madison, AL 35758</span></div>
+    </div>
+    <div class="tco-badges"><span class="tco-badge">ISO 9001:2015</span><span class="tco-badge">CE Certified</span><span class="tco-badge">Mon–Fri 7:00–4:30 CT</span></div>
+  </header>
+
+  <section class="tco-intro">
+    <div>
+      <h1>Order Form</h1>
+      <p>Pick a product line, give us the dimensions and electrical rating, and tell us where to ship. The spec sheet on the right fills in as you go so you can check it against the old heater or sensor before you send it.</p>
+    </div>
+    <div class="tco-fast"><b>Fastest way to reorder</b>Give us the old part number, ours or anyone else's, or email a photo of the old part and its tag to sales@thermalcorp.com. We'll figure out the rest.</div>
+  </section>
+
+  <form id="tco-form" class="tco-grid" novalidate>
+    <div class="tco-col">
+
+      <!-- 1 PRODUCT -->
+      <section class="tco-step">
+        <div class="tco-step-h"><span class="tco-step-n">1</span><h2>Product</h2><span class="tco-hint">Choose one line per order form. Need several? Submit one form per item.</span></div>
+        <div class="tco-step-b">
+          <div class="tco-products" id="tco-products"></div>
+          <div class="tco-reorder">
+            <label class="tco-row-check"><input type="checkbox" id="tco-isReorder" name="isReorder"> <span><b>Reorder by part number.</b> I have an old part number or tag and want to skip the detailed specs.</span></label>
+            <div class="tco-reorder-row" id="tco-reorderRow" hidden>
+              <div class="tco-f"><label class="tco-l" for="tco-oldPart">Old part number<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-oldPart" name="oldPart" type="text" placeholder="Thermal Corp or competitor number"></div><div class="tco-help">Anything printed on the tag. Competitor numbers are fine.</div></div>
+              <div class="tco-f"><label class="tco-l" for="tco-oldMaker">Who made it</label><div class="tco-ctl"><input id="tco-oldMaker" name="oldMaker" type="text" placeholder="Thermal Corporation, or another maker"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 SPECIFICATIONS -->
+      <section class="tco-step">
+        <div class="tco-step-h"><span class="tco-step-n">2</span><h2>Specifications</h2><span class="tco-hint" id="tco-specHint">Fields marked <span class="tco-req">*</span> are needed to build and price.</span></div>
+        <div class="tco-step-b">
+          <div id="tco-specFields" class="tco-fields"><div class="tco-empty">Select a product above to load its specification fields.</div></div>
+        </div>
+      </section>
+
+      <!-- 3 ORDER DETAILS -->
+      <section class="tco-step">
+        <div class="tco-step-h"><span class="tco-step-n">3</span><h2>Order details</h2><span class="tco-hint">Pricing from the catalog list; quantity discounts applied at confirmation.</span></div>
+        <div class="tco-step-b">
+          <div class="tco-fields">
+            <div class="tco-f tco-c4"><label class="tco-l" for="tco-po">PO number</label><div class="tco-ctl"><input id="tco-po" name="po" type="text" placeholder="Optional"></div></div>
+            <div class="tco-f tco-c4"><label class="tco-l" for="tco-needBy">Need-by date</label><div class="tco-ctl"><input id="tco-needBy" name="needBy" type="date"></div><div class="tco-help">Ship dates are approximate; we'll confirm when we acknowledge the order.</div></div>
+            <div class="tco-f tco-c4"><label class="tco-l" for="tco-annual">Annual usage</label><div class="tco-ctl tco-has-unit"><input id="tco-annual" name="annual" type="number" min="0" step="1" placeholder="Optional"><span class="tco-unit">pcs / yr</span></div><div class="tco-help">Helps us plan blanket pricing and production.</div></div>
+
+            <div class="tco-f tco-c6"><span class="tco-l">Shipping method<span class="tco-req">*</span></span>
+              <div class="tco-seg">
+                <label><input type="radio" name="shipMethod" value="UPS Ground" checked><span>UPS Ground <em class="tco-std">std</em></span></label>
+                <label><input type="radio" name="shipMethod" value="Expedited (2-day)"><span>2-Day</span></label>
+                <label><input type="radio" name="shipMethod" value="Expedited (next day)"><span>Next Day</span></label>
+                <label><input type="radio" name="shipMethod" value="My carrier account"><span>My carrier account</span></label>
+                <label><input type="radio" name="shipMethod" value="Will call / pick up in Madison, AL"><span>Will call</span></label>
+              </div>
+              <div class="tco-help">Shipments are F.O.B. Madison, AL. Freight is added to the invoice unless you use your own account.</div>
+            </div>
+            <div class="tco-f tco-c6" id="tco-carrierWrap" hidden><label class="tco-l" for="tco-carrierAcct">Carrier &amp; account number<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-carrierAcct" name="carrierAcct" type="text" placeholder="e.g. FedEx 1234-5678-9"></div></div>
+
+            <div class="tco-f tco-c6"><span class="tco-l">Payment<span class="tco-req">*</span></span>
+              <div class="tco-seg">
+                <label><input type="radio" name="payment" value="Open account (net 30)" checked><span>Open account · Net 30</span></label>
+                <label><input type="radio" name="payment" value="Credit card (we will call for card details)"><span>Credit card</span></label>
+                <label><input type="radio" name="payment" value="New customer - send credit application"><span>New customer</span></label>
+              </div>
+              <div class="tco-help">Terms: ½% off if paid within 10 days, otherwise net 30. Visa, Mastercard, Discover and American Express accepted. We never take card numbers on this form; we'll call you for them. New accounts can pay by card or file a credit application.</div>
+            </div>
+            <div class="tco-f tco-c6"><label class="tco-l" for="tco-files">Drawings, photos, tags</label><div class="tco-ctl"><input id="tco-files" name="files" type="file" multiple accept="image/*,.pdf,.dwg,.dxf,.step,.stp"></div><div class="tco-help">A photo of the old part and its tag answers most questions. Email the files to sales with your order reference; the names are recorded with the order.</div><div class="tco-file-list" id="tco-fileList"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 CONTACT -->
+      <section class="tco-step">
+        <div class="tco-step-h"><span class="tco-step-n">4</span><h2>Contact &amp; shipping</h2></div>
+        <div class="tco-step-b">
+          <div class="tco-fields">
+            <div class="tco-f tco-c6"><label class="tco-l" for="tco-company">Company<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-company" name="company" type="text" autocomplete="organization"></div></div>
+            <div class="tco-f tco-c6"><label class="tco-l" for="tco-contact">Your name<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-contact" name="contact" type="text" autocomplete="name"></div></div>
+            <div class="tco-f tco-c6"><label class="tco-l" for="tco-email">Email<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-email" name="email" type="email" autocomplete="email"></div></div>
+            <div class="tco-f tco-c6"><label class="tco-l" for="tco-phone">Phone<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-phone" name="phone" type="tel" autocomplete="tel"></div></div>
+
+            <div class="tco-subhead">Ship to</div>
+            <div class="tco-f tco-c8"><label class="tco-l" for="tco-shipAddr">Street address<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-shipAddr" name="shipAddr" type="text" autocomplete="shipping street-address"></div></div>
+            <div class="tco-f tco-c4"><label class="tco-l" for="tco-shipAttn">Attention</label><div class="tco-ctl"><input id="tco-shipAttn" name="shipAttn" type="text" placeholder="Receiving, maintenance…"></div></div>
+            <div class="tco-f tco-c6"><label class="tco-l" for="tco-shipCity">City<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-shipCity" name="shipCity" type="text" autocomplete="shipping address-level2"></div></div>
+            <div class="tco-f tco-c3"><label class="tco-l" for="tco-shipState">State<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-shipState" name="shipState" type="text" autocomplete="shipping address-level1" maxlength="2" placeholder="AL"></div></div>
+            <div class="tco-f tco-c3"><label class="tco-l" for="tco-shipZip">ZIP<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-shipZip" name="shipZip" type="text" autocomplete="shipping postal-code" inputmode="numeric"></div></div>
+
+            <div class="tco-subhead">Bill to</div>
+            <div class="tco-f"><label class="tco-row-check"><input type="checkbox" id="tco-billSame" name="billSame" checked> <span>Same as shipping address</span></label></div>
+            <div class="tco-f tco-c8" data-bill hidden><label class="tco-l" for="tco-billAddr">Street address<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-billAddr" name="billAddr" type="text" autocomplete="billing street-address"></div></div>
+            <div class="tco-f tco-c4" data-bill hidden><label class="tco-l" for="tco-apEmail">A/P email</label><div class="tco-ctl"><input id="tco-apEmail" name="apEmail" type="email" placeholder="Where invoices go"></div></div>
+            <div class="tco-f tco-c6" data-bill hidden><label class="tco-l" for="tco-billCity">City<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-billCity" name="billCity" type="text" autocomplete="billing address-level2"></div></div>
+            <div class="tco-f tco-c3" data-bill hidden><label class="tco-l" for="tco-billState">State<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-billState" name="billState" type="text" maxlength="2" autocomplete="billing address-level1"></div></div>
+            <div class="tco-f tco-c3" data-bill hidden><label class="tco-l" for="tco-billZip">ZIP<span class="tco-req">*</span></label><div class="tco-ctl"><input id="tco-billZip" name="billZip" type="text" autocomplete="billing postal-code" inputmode="numeric"></div></div>
+
+            <div class="tco-f"><label class="tco-l" for="tco-comments">Anything else</label><div class="tco-ctl"><textarea id="tco-comments" name="comments" placeholder="Application, operating temperature, what failed on the old one, special packaging or tagging…"></textarea></div></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SPEC SHEET -->
+    <aside class="tco-sheet">
+      <div class="tco-sheet-card">
+        <div class="tco-sheet-top"><h3>Spec sheet</h3><span class="tco-ref" id="tco-refNo">DRAFT</span></div>
+        <div class="tco-sheet-body">
+          <div class="tco-spec-product" id="tco-sumProduct">No product selected<small>Pick a product line in step 1.</small></div>
+          <div class="tco-spec-line" id="tco-sumLine">—</div>
+          <dl class="tco-kv" id="tco-sumKv"></dl>
+          <div class="tco-chips" id="tco-sumChips"></div>
+          <div class="tco-missing" id="tco-sumMissing"></div>
+          <label class="tco-row-check tco-terms"><input type="checkbox" id="tco-agree" name="agree"> <span>I agree to Thermal Corporation's <a href="/how-to-order/#terms-and-conditions" target="_blank" rel="noopener">Terms &amp; Conditions of Sale</a>: F.O.B. shipping point, prices exclude tax, an engineering charge may apply to the first order of a new design, and cancellations or returns need written approval.</span></label>
+          <button class="tco-btn" type="submit" id="tco-submitBtn">Place order</button>
+          <div class="tco-btn-row"><button class="tco-btn tco-ghost" type="button" id="tco-clearBtn">Clear form</button></div>
+        </div>
+      </div>
+    </aside>
+  </form>
+
+  <!-- CONFIRMATION -->
+  <section class="tco-step" id="tco-done" hidden>
+    <div class="tco-step-b tco-done">
+      <h2 id="tco-doneTitle">Order ready to send</h2>
+      <p id="tco-doneLead" style="color:var(--tco-muted)"></p>
+      <pre id="tco-doneText"></pre>
+      <div class="tco-btn-row">
+        <button class="tco-btn tco-ghost" type="button" id="tco-copyBtn">Copy order text</button>
+        <a class="tco-btn tco-ghost" id="tco-mailLink" href="#">Open in email</a>
+        <button class="tco-btn tco-ghost" type="button" id="tco-editBtn">Back to form</button>
+      </div>
+      <div class="tco-contacts">
+        <div class="tco-contact-big">sales@thermalcorp.com<span>Email photos or drawings with the order reference in the subject line.</span></div>
+        <div class="tco-contact-big">800-633-2962<span>Customer service, Monday–Friday 7:00 a.m. to 4:30 p.m. Central.</span></div>
+        <div class="tco-contact-big">256-837-0265<span>Fax, if that's how your purchasing department works.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="tco-foot">
+    <span>Thermal Corporation · 1264 Slaughter Road, Madison, AL 35758</span>
+    <span>Lead length tolerance ±1" to 72", ±2% over</span>
+    <span>Prices subject to change without notice</span>
+  </footer>
+</div>
+<div class="tco-toast" id="tco-toast"></div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="tc-year">2026</span> Thermal Corporation. All rights reserved.</p>
+  </footer>
+
+  <script src="/assets/js/header.js"></script>
+  <script src="/assets/js/order-form.js"></script>
+</body>
+</html>

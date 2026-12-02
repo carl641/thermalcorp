@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My WordPress</title>
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/header.css">
+  <link rel="stylesheet" href="/assets/css/home.css">
+</head>
+<body>
+  <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="tc-site-header" id="tc-header">
+  <div class="tc-util-bar">
+    <strong>MADE IN THE USA · SINCE 1969</strong>
+    <div class="tc-util-right">
+      <span>sales@thermalcorp.com</span>
+      <strong>(800) 633-2962</strong>
+      <span class="tc-util-badge">SINCE 1969</span>
+    </div>
+  </div>
+
+  <div class="tc-main-bar">
+    <a class="tc-brand" href="/">
+      <img src="/images/2026-Thermal-Corporation-Logo-2-1.png" alt="Thermal Corporation">
+    </a>
+
+    <div class="tc-nav-scroll" id="tc-mobile-menu">
+      <nav class="tc-nav-items" aria-label="Main">
+
+        <!-- PRODUCTS
+             Removed: Finned Strip Heaters, Spring Bands, Immersion & Process,
+             Nozzle Band Heaters, Temperature Controllers. -->
+        <div class="tc-nav-group" data-menu="products">
+          <a class="tc-nav-item" href="/products/">Products</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-products" aria-label="Show Products menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-products">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Band Heaters</div>
+              <div class="tc-mega-links">
+                <a href="/mica-band-heaters/">Mica Band Heaters</a>
+                <a href="/ceramic-band-heaters/">Ceramic Band Heaters</a>
+                <a href="/rectangular-band-heaters/">Rectangular Band Heaters</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/strip-heaters/">Strip Heaters</a>
+              <a class="tc-mega-kicker" href="/cartridge-heaters/">Cartridge Heaters</a>
+              <div class="tc-mega-kicker" style="margin-top:8px">Sensing &amp; Control</div>
+              <div class="tc-mega-links">
+                <a href="/thermocouples-rtds/">Thermocouples &amp; RTDs</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/accessories/">Heating Accessories</a>
+            </div>
+            <div class="tc-mega-feature tc-red">
+              <div class="tc-kicker">Fastest route</div>
+              <div class="tc-headline">Know the part number? Quote it in a minute.</div>
+              <a class="tc-btn-flame tc-on-red" href="/quote">Start a Quote
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESOURCES — How to Order links point to sections on the
+             ordering page. Change /how-to-order/ if that page uses a different slug. -->
+        <div class="tc-nav-group" data-menu="resources">
+          <a class="tc-nav-item" href="/resources">Resources</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-resources" aria-label="Show Resources menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-resources">
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/how-to-order/">How to Order &rarr;</a>
+              <div class="tc-mega-links">
+                <a href="/how-to-order/#how-to-place-an-order">How to Place an Order</a>
+                <a href="/files/Thermal-Credit-Application.pdf" target="_blank" rel="noopener">Credit Application <span class="tc-file-tag">PDF</span></a>
+                <a href="/how-to-order/#faq">FAQ</a>
+                <a href="/how-to-order/#terms-and-conditions">Terms &amp; Conditions</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Technical References</div>
+              <div class="tc-mega-links">
+                <a href="/sizing-watt-density/">Sizing &amp; Watt Density</a>
+                <a href="/termination-lead-options/">Termination &amp; Lead Options</a>
+                <a href="/thermocouple-rtd-reference/">Thermocouple &amp; RTD Reference</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Downloads &amp; Articles</div>
+              <div class="tc-mega-links">
+                <a href="#">Product Catalog</a>
+                <a href="#">Articles and Videos</a>
+                <a href="#">Request a physical copy of our product catalog</a>
+              </div>
+            </div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Most downloaded</div>
+              <div class="tc-headline">Product Catalog</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="tc-nav-group" data-menu="company">
+          <a class="tc-nav-item" href="/company">Company</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-company" aria-label="Show Company menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-company">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">About</div>
+              <div class="tc-mega-links">
+                <a href="/about">About Us</a>
+                <a href="#">Leave Feedback</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Industries We Serve</div>
+              <div class="tc-mega-links">
+                <a href="/industries#plastics">Plastics</a>
+                <a href="/industries#packaging-converting">Packaging &amp; Converting</a>
+                <a href="/industries#foundry-refractory-heat-treat">Foundry, Refractory &amp; Heat Treat</a>
+                <a href="/industries#food-processing">Food Processing</a>
+                <a href="/industries#rubber-composites">Rubber &amp; Composites</a>
+                <a href="/industries#aerospace-defense">Aerospace &amp; Defense</a>
+              </div>
+            </div>
+            <div class="tc-mega-col"></div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Talk to us</div>
+              <div style="font-size:15px; line-height:1.5">Nationwide shipping<br>sales@thermalcorp.com</div>
+              <div style="font-size:15px; font-weight:700">(800) 633-2962</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="tc-nav-item" href="/blog">Blog</a>
+        <a class="tc-nav-item" href="/contact">Contact</a>
+      </nav>
+
+      <!-- Mobile drawer footer (hidden on desktop) -->
+      <div class="tc-drawer-foot">
+        <div class="tc-kicker">Talk to an engineer</div>
+        <a class="tc-drawer-phone" href="tel:+18006332962">(800) 633-2962</a>
+        <a class="tc-drawer-email" href="mailto:sales@thermalcorp.com">sales@thermalcorp.com</a>
+        <a class="tc-btn-flame" href="/quote">Request a Quote
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="tc-bar-right">
+      <div class="tc-phone-block">
+        <div class="tc-label">Talk to an engineer</div>
+        <div class="tc-number">(800) 633-2962</div>
+      </div>
+      <a class="tc-btn-flame" href="/quote" aria-label="Request a Quote">
+        <span class="tc-btn-label">Request a Quote</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="flex-shrink:0" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <button class="tc-menu-toggle" type="button" aria-expanded="false" aria-controls="tc-mobile-menu" aria-label="Open menu">
+        <span class="tc-burger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="content">
+<main class="tc-content">
+
+  <!-- HERO -->
+  <section class="tc-hero">
+    <div class="tc-hero-copy">
+      <div class="tc-flame"></div>
+      <div class="tc-kicker">Manufacturer of industrial heating products since 1969</div>
+      <h1>Industrial heaters, sensors and controls &mdash; one supplier.</h1>
+      <p>Band, cartridge and strip heaters, thermocouples, RTDs, controllers and accessories. Hundreds of configurations, built to order, custom ordered and shipped nationwide.</p>
+      <div style="display:flex; gap:12px; padding-top:8px">
+        <a class="tc-btn" href="#quote">Request a Quote
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+        <a class="tc-btn-plain" href="#products">Browse Products</a>
+      </div>
+    </div>
+    <div class="tc-slider" id="tc-slider">
+      <div class="tc-slide is-active"><img decoding="async" src="/images/KB-on-Machine.webp" alt="Band heaters on a barrel"></div>
+      <div class="tc-slide"><img decoding="async" src="/images/Temp-Sensor-Image-Top-Moving-Page.webp" alt="Cartridge heaters and sensors"></div>
+      <div class="tc-slide"><img decoding="async" src="/images/CH-Block-Top-Moving-Page-Image.jpg" alt="Production floor"></div>
+      <div class="tc-dots">
+        <button class="tc-dot is-active" data-slide="0" aria-label="Slide 1"><span></span></button>
+        <button class="tc-dot" data-slide="1" aria-label="Slide 2"><span></span></button>
+        <button class="tc-dot" data-slide="2" aria-label="Slide 3"><span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMISES -->
+  <section class="tc-promises">
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">Since 1969</div>
+      <div class="tc-promise-note">Manufacturing in the United States</div>
+    </div>
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">Same day</div>
+      <div class="tc-promise-note">Typical response on quote requests</div>
+    </div>
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">Quick ship</div>
+      <div class="tc-promise-note">On select products. Call for availability.</div>
+    </div>
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">ISO 9001</div>
+      <div class="tc-promise-note">Certified quality system &middot; CE marked</div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="tc-section-head">
+      <div class="tc-flame"></div>
+      <div class="tc-section-head-row">
+        <h2>Product families</h2>
+        <div class="tc-section-head-sub">Hundreds of configurations, built to order.</div>
+        <a class="tc-link" href="#catalog">Full catalog &rarr;</a>
+      </div>
+    </div>
+    <div class="tc-products">
+      <a class="tc-product" href="#mica-band">
+        <div class="tc-product-img"><img decoding="async" src="/images/BH-Image-rotated.jpg" alt="Mica Band Heaters"></div>
+        <div class="tc-product-name">Mica Band Heaters</div>
+        <div class="tc-product-spec">Up to 900&deg;F. Clamp, barrel and nozzle styles with any cutout or termination.</div>
+        <div class="tc-product-cta">View configurations &rarr;</div>
+      </a>
+      <a class="tc-product" href="#ceramic-band">
+        <div class="tc-product-img"><img decoding="async" src="/images/KB-Image.jpg" alt="Ceramic Band Heaters"></div>
+        <div class="tc-product-name">Ceramic Band Heaters</div>
+        <div class="tc-product-spec">Up to 1400&deg;F. Insulated for longer life and lower wattage draw in molding and extrusion.</div>
+        <div class="tc-product-cta">View configurations &rarr;</div>
+      </a>
+      <a class="tc-product" href="#rect-band">
+        <div class="tc-product-img"><img decoding="async" src="/images/Recatngular-BH-Image.jpg" alt="Rectangular Band Heaters"></div>
+        <div class="tc-product-name">Rectangular Band Heaters</div>
+        <div class="tc-product-spec">Mica construction in rectangular form, built to your specific configuration.</div>
+        <div class="tc-product-cta">View configurations &rarr;</div>
+      </a>
+      <a class="tc-product" href="#cartridge">
+        <div class="tc-product-img"><img decoding="async" src="/images/CH-Image.jpg" alt="Cartridge Heaters"></div>
+        <div class="tc-product-name">Cartridge Heaters</div>
+        <div class="tc-product-spec">Swaged, magnesium-oxide insulated units with Incoloy sheaths for higher corrosion resistance.</div>
+        <div class="tc-product-cta">View configurations &rarr;</div>
+      </a>
+      <a class="tc-product" href="#strip">
+        <div class="tc-product-img"><img decoding="async" src="/images/SH-Image-rotated.jpg" alt="Strip Heaters"></div>
+        <div class="tc-product-name">Strip Heaters</div>
+        <div class="tc-product-spec">Nickel-chromium element wound on mica, folded in coated steel. Flat surface heating.</div>
+        <div class="tc-product-cta">View configurations &rarr;</div>
+      </a>
+      <a class="tc-product" href="#sensors">
+        <div class="tc-product-img"><img decoding="async" src="/images/TS-Image.jpg" alt="Thermocouples & RTDs"></div>
+        <div class="tc-product-name">Thermocouples &amp; RTDs</div>
+        <div class="tc-product-spec">Welded tips, machined to the bottom of your hole.</div>
+        <div class="tc-product-cta">View configurations &rarr;</div>
+      </a>
+      <a class="tc-product" href="/accessories/">
+        <div class="tc-product-img"><img decoding="async" src="/images/Temp-Controllers-Accessories-Image.png" alt="Heating Accessories"></div>
+        <div class="tc-product-name">Heating Accessories</div>
+        <div class="tc-product-spec">Controllers, wire, connectors and the hardware that finishes the installation.</div>
+        <div class="tc-product-cta">View details &rarr;</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ONE SUPPLIER -->
+  <section class="tc-split">
+    <div class="tc-split-img"><img decoding="async" src="/images/thermalproducts-2.jpg" alt="Product range or assembly line"></div>
+    <div class="tc-split-copy">
+      <div class="tc-flame"></div>
+      <div class="tc-kicker">One supplier, whole line</div>
+      <h2>The whole heating line, from one catalog.</h2>
+      <p>Heaters, sensors, controllers and the accessories that connect them &mdash; configured, built and cross-referenced to the parts you are replacing, so one order covers the machine.</p>
+      <div class="tc-steps">
+        <div class="tc-step"><div class="tc-step-num">01</div><div class="tc-step-text">Find the configuration</div></div>
+        <div class="tc-step"><div class="tc-step-num">02</div><div class="tc-step-text">Confirm specs with an engineer</div></div>
+        <div class="tc-step"><div class="tc-step-num">03</div><div class="tc-step-text">Same-day quote, quick ship on select products</div></div>
+      </div>
+      <a class="tc-btn" href="#catalog" style="width:max-content">Browse the Catalog
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section>
+    <div class="tc-section-head">
+      <div class="tc-flame"></div>
+      <div class="tc-section-head-row">
+        <h2>Where our heaters run</h2>
+        <a class="tc-link" href="#industries">All industries &rarr;</a>
+      </div>
+    </div>
+    <div class="tc-industries">
+      <div class="tc-industry">
+        <div class="tc-industry-img"><img decoding="async" src="/images/Plastics-Processing-Image-Industry.jpeg" alt="Plastics"></div>
+        <div class="tc-industry-name">Plastics Processing</div>
+        <div class="tc-industry-note">Injection molding, barrels and nozzles</div>
+      </div>
+      <div class="tc-industry">
+        <div class="tc-industry-img"><img decoding="async" src="/images/Energy-Industry-Image.webp" alt="Energy"></div>
+        <div class="tc-industry-name">Energy</div>
+        <div class="tc-industry-note">Profile, sheet and pipe lines</div>
+      </div>
+      <div class="tc-industry">
+        <div class="tc-industry-img"><img decoding="async" src="/images/Packaging-Industry-Image.jpeg" alt="Packaging"></div>
+        <div class="tc-industry-name">Packaging</div>
+        <div class="tc-industry-note">Sealing bars and hot-melt systems</div>
+      </div>
+      <div class="tc-industry">
+        <div class="tc-industry-img"><img decoding="async" src="/images/Food-Beverage-Industry-Image.webp" alt="Food & Beverage"></div>
+        <div class="tc-industry-name">Food &amp; Beverage</div>
+        <div class="tc-industry-note">Sanitary and controlled processes</div>
+      </div>
+      <div class="tc-industry">
+        <div class="tc-industry-img"><img decoding="async" src="/images/Defense-Aerospace-Industry-Image.jpg" alt="Defense & Aerospace"></div>
+        <div class="tc-industry-name">Defense &amp; Aerospace</div>
+        <div class="tc-industry-note">Made-in-USA supply chains</div>
+      </div>
+      <div class="tc-industry">
+        <div class="tc-industry-img"><img decoding="async" src="/images/Construction-Industry-Image-scaled.jpg" alt="Construction"></div>
+        <div class="tc-industry-name">Construction</div>
+        <div class="tc-industry-note">Equipment, curing and site heating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="tc-resources">
+    <div class="tc-resource">
+      <div class="tc-eyebrow">Guide</div>
+      <div class="tc-resource-title">Band Heater Buyer's Guide</div>
+      <div class="tc-resource-desc">Mica or ceramic, watt density, clamping and termination &mdash; how to specify the right band the first time.</div>
+      <div class="tc-resource-cta">Read the guide &rarr;</div>
+    </div>
+    <div class="tc-resource">
+      <div class="tc-eyebrow">Download</div>
+      <div class="tc-resource-title">2024 Product Catalog</div>
+      <div class="tc-resource-desc">Every family, configuration and dimension table in one PDF, updated for 2024.</div>
+      <div class="tc-resource-cta">Download PDF &rarr;</div>
+    </div>
+    <div class="tc-resource">
+      <div class="tc-eyebrow">Certifications</div>
+      <div class="tc-resource-title">ISO 9001 &amp; CE</div>
+      <div class="tc-resource-desc">Current certificates for your supplier file, available without a form.</div>
+      <div class="tc-resource-cta">Download certificates &rarr;</div>
+    </div>
+  </section>
+
+  <!-- POSTER CTA -->
+  <section class="tc-poster">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div class="tc-flame"></div>
+      <div class="tc-poster-kicker">Request a quote</div>
+      <div class="tc-poster-title">Tell us what it has to heat. We’ll build it.</div>
+    </div>
+    <div class="tc-poster-actions">
+      <a class="tc-btn tc-btn--inverse" href="#quote">Request a Quote
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <a class="tc-btn-plain tc-btn-plain--inverse" href="tel:8006332962">Call (800) 633-2962</a>
+    </div>
+  </section>
+
+</main>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="tc-year">2026</span> Thermal Corporation. All rights reserved.</p>
+  </footer>
+
+  <script src="/assets/js/header.js"></script>
+  <script src="/assets/js/home.js"></script>
+</body>
+</html>

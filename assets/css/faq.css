@@ -1,0 +1,360 @@
+.tc-info {
+    --tc-red: #e51c39;
+    --tc-red-dark: #9e1116;
+    --tc-ink: #201e1d;
+    --tc-body: #3d3a38;
+    --tc-muted: #5b5754;
+    --tc-surface: #f3f2f2;
+    --tc-divider: #d8d5d3;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    border-inline: 2px solid var(--tc-ink);
+    background: #fff;
+    color: var(--tc-ink);
+    font-family: "Archivo", system-ui, sans-serif;
+  }
+
+  .tc-info,
+  .tc-info *,
+  .tc-info *::before,
+  .tc-info *::after { box-sizing: border-box; }
+
+  .tc-info h1,
+  .tc-info h2,
+  .tc-info h3,
+  .tc-info p,
+  .tc-info ol,
+  .tc-info ul,
+  .tc-info li,
+  .tc-info dl,
+  .tc-info dt,
+  .tc-info dd { margin: 0; padding: 0; }
+
+  .tc-info ol,
+  .tc-info ul { list-style: none; }
+
+  .tc-info h1,
+  .tc-info h2,
+  .tc-info h3 {
+    color: var(--tc-ink);
+    font-family: inherit;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    text-transform: none;
+    text-wrap: balance;
+  }
+
+  .tc-info h1 {
+    font-size: clamp(36px, 4.2vw, 58px);
+    line-height: 1.05;
+  }
+
+  .tc-info h2 {
+    font-size: 34px;
+    line-height: 1.15;
+  }
+
+  .tc-info h3 {
+    font-size: 22px;
+    line-height: 1.25;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+
+  .tc-info p {
+    color: var(--tc-body);
+    font-size: 17px;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+
+  .tc-info a {
+    color: var(--tc-red-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .tc-info a:hover { text-decoration-thickness: 2px; }
+
+  .tc-info a:focus-visible {
+    outline: 2px solid var(--tc-red-dark);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  .tc-info .tc-info-kicker {
+    color: var(--tc-red-dark);
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  .tc-info-flame {
+    width: 56px;
+    height: 6px;
+    background: var(--tc-red);
+    border-radius: 3px 3px 3px 0;
+  }
+
+  /* Anchor targets (#faq, #ordering, #terms) */
+  .tc-info section[id] { scroll-margin-top: 32px; }
+
+  /* Introduction and customer service details */
+  .tc-info-hero {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr;
+    border-bottom: 2px solid var(--tc-ink);
+  }
+
+  .tc-info-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    min-width: 0;
+    padding: 80px 64px;
+  }
+
+  .tc-info-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+  }
+
+  .tc-info-jump a {
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+
+  .tc-info-contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 64px;
+    border-left: 2px solid var(--tc-ink);
+    background: var(--tc-surface);
+  }
+
+  .tc-info-contact .tc-info-kicker { margin-bottom: 20px; }
+
+  .tc-info-contact-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 0;
+    border-top: 1px solid var(--tc-divider);
+  }
+
+  .tc-info-contact-row:last-child { padding-bottom: 0; }
+
+  .tc-info-contact dt {
+    color: var(--tc-muted);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .tc-info-contact dd {
+    color: var(--tc-ink);
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  /* Frequently asked questions */
+  .tc-info-faq {
+    display: grid;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    gap: 80px;
+    align-items: start;
+    padding: 80px 64px;
+    border-bottom: 2px solid var(--tc-ink);
+  }
+
+  .tc-info-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+  }
+
+  .tc-info-qa { min-width: 0; }
+
+  .tc-info-qa-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 28px 0;
+    border-top: 1px solid var(--tc-divider);
+  }
+
+  .tc-info-qa-item:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .tc-info-qa-item:last-child { padding-bottom: 0; }
+
+  /* Ordering information */
+  .tc-info-order {
+    display: grid;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    gap: 80px;
+    align-items: start;
+    padding: 64px;
+    border-bottom: 2px solid var(--tc-ink);
+    background: var(--tc-red);
+  }
+
+  .tc-info-order .tc-info-flame {
+    margin-bottom: 24px;
+    background: #fff;
+  }
+
+  .tc-info-order h2 {
+    color: #fff;
+    font-size: clamp(30px, 3vw, 40px);
+    line-height: 1.08;
+  }
+
+  .tc-info-order-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  .tc-info-order p {
+    color: #fff;
+    font-size: 19px;
+    line-height: 1.55;
+    font-weight: 600;
+  }
+
+  .tc-info-order a { color: #fff; }
+
+  .tc-info-order a:focus-visible { outline-color: #fff; }
+
+  /* Terms and Conditions of Sale */
+  .tc-info-terms { padding: 80px 64px; }
+
+  .tc-info-terms .tc-info-heading { margin-bottom: 48px; }
+
+  .tc-info .tc-info-term {
+    display: grid;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    gap: 80px;
+    align-items: start;
+    padding: 32px 0;
+    border-top: 1px solid var(--tc-divider);
+  }
+
+  .tc-info .tc-info-term:last-child { padding-bottom: 0; }
+
+  .tc-info-term-num {
+    margin-right: 4px;
+    color: var(--tc-red-dark);
+  }
+
+  .tc-info-term-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  /* Tablet */
+  @media (max-width: 1100px) {
+    .tc-info-intro { padding: 56px 40px; }
+    .tc-info-contact { padding: 48px 40px; }
+
+    .tc-info-faq {
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: 48px;
+      padding: 64px 40px;
+    }
+
+    .tc-info-order {
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: 48px;
+      padding: 56px 40px;
+    }
+
+    .tc-info-terms { padding: 64px 40px; }
+
+    .tc-info .tc-info-term {
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: 48px;
+    }
+  }
+
+  @media (max-width: 960px) {
+    .tc-info { border-inline: 0; }
+    .tc-info-hero { grid-template-columns: 1fr; }
+    .tc-info-intro { padding: 56px 32px; }
+
+    .tc-info-contact {
+      padding: 40px 32px;
+      border-left: 0;
+      border-top: 2px solid var(--tc-ink);
+    }
+
+    .tc-info-faq {
+      grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+      gap: 32px;
+      padding: 56px 32px;
+    }
+
+    .tc-info h2 { font-size: 30px; }
+
+    .tc-info-order {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 56px 32px;
+    }
+
+    .tc-info-order h2 { font-size: 36px; }
+    .tc-info-terms { padding: 56px 32px; }
+    .tc-info-terms .tc-info-heading { margin-bottom: 40px; }
+
+    .tc-info .tc-info-term {
+      grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+      gap: 32px;
+    }
+  }
+
+  /* Phone */
+  @media (max-width: 600px) {
+    .tc-info-intro { padding: 40px 20px; gap: 20px; }
+    .tc-info h1 { font-size: 36px; }
+    .tc-info h2 { font-size: 28px; }
+    .tc-info h3 { font-size: 20px; }
+    .tc-info p { font-size: 16px; }
+    .tc-info-jump { flex-direction: column; gap: 8px; }
+    .tc-info-contact { padding: 32px 20px; }
+    .tc-info-contact dd { font-size: 19px; }
+
+    .tc-info-faq {
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding: 40px 20px;
+    }
+
+    .tc-info-qa-item { padding: 24px 0; }
+    .tc-info-order { padding: 44px 20px; }
+    .tc-info-order h2 { font-size: 30px; }
+    .tc-info-order p { font-size: 17px; }
+    .tc-info-terms { padding: 40px 20px; }
+    .tc-info-terms .tc-info-heading { margin-bottom: 32px; }
+
+    .tc-info .tc-info-term {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 24px 0;
+    }
+  }
