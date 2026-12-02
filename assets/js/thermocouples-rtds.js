@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
 
     var FAMILY = {
       gp: 'General Purpose Plastic Probe', fb: 'Fixed Bayonet Plastic Probe', ub: 'Universal Bayonet Plastic Probe',
@@ -67,7 +67,7 @@
     CONFIGS.forEach(function (c) {
       var a = document.createElement('a');
       a.className = 'tc-config';
-      a.href = '/request-a-quote/?config=' + c[0];
+      a.href = '../request-a-quote/?config=' + c[0];
       a.dataset.num = c[0] + (c[1] ? ' ' + c[1] : '');
       a.dataset.family = c[2];
       a.dataset.term = c[3];

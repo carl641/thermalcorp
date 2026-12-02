@@ -19,9 +19,14 @@ assets/js/<slug>.js         Per-page scripts (sliders, configuration tables, ord
 images/                     All images, downloaded from the original site
 files/                      PDFs (credit application)
 tools/build.py              The script that generated the pages from the saved source HTML
+tools/relativize.py         Converts /root/paths to relative paths (run after build.py)
+.nojekyll                   Tells GitHub Pages to serve files as-is
 ```
 
-Links are root-relative (`/products/`), so serve the folder from a web root.
+All links are relative (`../products/`), so the site works from a domain root or a
+subfolder, such as a GitHub Pages project site at `https://<user>.github.io/thermalcorp/`.
+If you add a page, write links relative to it, or write `/path` links and then run
+`python3 tools/relativize.py`.
 
 ## Preview locally
 
@@ -33,7 +38,7 @@ Then open http://localhost:8080/.
 
 ## Known gaps carried over from the original site
 
-- `/quote` and `/contact` (used by the header buttons and nav) return 404 on the original site too, so those pages still need to be built.
+- These pages are linked from the site but don't exist on the original site either, so they still need to be built: `/quote`, `/contact`, `/request-a-quote` (the product tables link to it with `?config=`), and `/catalog`. Some older internal links, such as `/watt-density-heater-life/` and `/custom-products/`, are also missing.
 - `images/BandHeaterSpecs.png`, `images/TC-ColorCodes-1.png` and `images/TC-ColorCodes-2.png` are missing on the original site too (404). The pages already point at these paths, so you can add the files to `images/`.
 - Some blog posts link to old thermalcorporation.com pages with no equivalent here (for example `/contact/` and `/request-a-quote`). Those links still point at the live site.
 - The order form submits to Jotform (`submit.jotform.com`), the same as the original.

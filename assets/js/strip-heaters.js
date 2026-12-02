@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
 
     var TERM = { pt: 'Post Terminals', lw: 'Lead Wires' };
 
@@ -44,7 +44,7 @@
     CONFIGS.forEach(function (c) {
       var a = document.createElement('a');
       a.className = 'tc-config';
-      a.href = '/request-a-quote/?config=' + c[0];
+      a.href = '../request-a-quote/?config=' + c[0];
       a.dataset.num = c[0];
       a.dataset.term = c[1];
       a.dataset.mount = c[2];

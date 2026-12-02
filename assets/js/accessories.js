@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
     var BLACK = '<span class="tc-swatch" style="background:#000"></span>Black';
     var YELLOW = '<span class="tc-swatch" style="background:#f5c400"></span>Yellow';
     var GROUP = { gen: 'General accessory', tc: 'Thermocouple accessory' };
@@ -32,10 +32,10 @@
         'Highest-quality electrical ceramic with water absorption under .005. Rated at 300V and 2000°F.',
         ['AWG','Catalog #'], [['18–22','4022-14'],['16–18','4022-15'],['14–16','4022-16'],['10–12','4022-17']]],
       ['Ceramic terminal covers','gen','Acc-CeramicTerminalCover.jpg',
-        'For <a class="tc-link" href="/mica-band-heaters/">mica band</a> and <a class="tc-link" href="/strip-heaters/">strip heaters</a> with post terminals, protecting single or double wire connections. The top cap has a 10-24 internal thread and fits either the round or rectangular base. Caps and bases sold separately.',
+        'For <a class="tc-link" href="../mica-band-heaters/">mica band</a> and <a class="tc-link" href="../strip-heaters/">strip heaters</a> with post terminals, protecting single or double wire connections. The top cap has a 10-24 internal thread and fits either the round or rectangular base. Caps and bases sold separately.',
         ['Catalog #'], [['4019-16'],['4019-17'],['4019-18']]],
       ['Nickel-coated copper ring terminals','gen','Acc-RingTerminals.jpg',
-        'For crimp connections on <a class="tc-link" href="/ceramic-band-heaters/">ceramic band heaters</a>. Rated at 900°F; ring accepts a 1/4″ stud. Packs of 100 only.',
+        'For crimp connections on <a class="tc-link" href="../ceramic-band-heaters/">ceramic band heaters</a>. Rated at 900°F; ring accepts a 1/4″ stud. Packs of 100 only.',
         ['AWG','Catalog #'], [['18–22','4022-10']]],
       ['Solid nickel ring terminals','gen','Acc-RingTerminals1.jpg',
         'For crimp connections. Rated at 1200°F; ring accepts a No. 10 stud. Packs of 100.',
@@ -45,7 +45,7 @@
         'Nickel-plated, rated at 900°F. Packs of 100.',
         ['AWG','Catalog #'], [['14–16','4022-18'],['10–12','4022-19']]],
       ['Ease/Aid release &amp; heat transfer agent','gen','Acc-EaseAid.jpg',
-        'For <a class="tc-link" href="/cartridge-heaters/">cartridge heaters</a>. Improves performance in the hole and eases removal. 4 oz. bottle with dauber in the cap.',
+        'For <a class="tc-link" href="../cartridge-heaters/">cartridge heaters</a>. Improves performance in the hole and eases removal. 4 oz. bottle with dauber in the cap.',
         ['Catalog #'], [['0022-19']]],
       ['Current ring','gen','Acc-CurrentRing.jpg',
         'A safe, economical way to show whether current is flowing. Pass the wire through the center; the LED lights above two amps. The ring hangs on the wire and can be secured with a nylon tie. Optional mounting bracket.',
@@ -72,7 +72,7 @@
         'Standard size with six circuits, type and circuit number marked on the front. All wiring and installation from the front of the panel. Panel cutout 4-5/16″ × 1-1/4″.',
         ['Type','Color','Catalog #'], [['J · Iron/Constantan',BLACK,'3003-13'],['K · Chromel/Alumel',YELLOW,'3003-14']]],
       ['Bayonet adapters','tc','Acc-BayonetAdapter.jpg',
-        'Mating parts for every bayonet probe: configurations 206–215, 250 and 806–815. See the <a class="tc-link" href="/thermocouples-rtds-2/#bayonet">bayonet selection table</a> for fixed-length probes.',
+        'Mating parts for every bayonet probe: configurations 206–215, 250 and 806–815. See the <a class="tc-link" href="../thermocouples-rtds-2/#bayonet">bayonet selection table</a> for fixed-length probes.',
         ['Length','Thread','Catalog #'],
         [['7/8″ (22.2mm)','1/8-27 NPT','2015-10'],['7/8″ (22.2mm)','3/8-24','2015-11'],['1-1/2″ (34.9mm)','1/8-27 NPT','2015-12'],['1-1/2″ (34.9mm)','3/8-24','2015-13'],['2-1/2″ (63.5mm)','1/8-27 NPT','2015-14'],['2-1/2″ (63.5mm)','3/8-24','2015-15']]],
       ['Compression fittings','tc','Acc-CompFittings.jpg',

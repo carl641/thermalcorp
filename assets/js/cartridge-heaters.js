@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
 
     var FAMILY = { std: 'Standard', md: 'Mica Disc', st: 'Teflon Leads', nr: 'Right Angle', ce: 'Copper Elbow' };
     var PROT = { plain: 'Leads', braid: 'Stainless braid', hose: 'Stainless hose', beads: 'Ceramic beads', posts: 'Post terminals' };
@@ -53,7 +53,7 @@
     CONFIGS.forEach(function (c) {
       var a = document.createElement('a');
       a.className = 'tc-config';
-      a.href = '/request-a-quote/?style=' + c[0];
+      a.href = '../request-a-quote/?style=' + c[0];
       a.dataset.code = c[0];
       a.dataset.family = c[2];
       a.dataset.prot = c[3];

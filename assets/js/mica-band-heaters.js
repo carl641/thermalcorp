@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
 
     var FAMILY = {
       lws: 'Lead Wires with Straps',
@@ -81,7 +81,7 @@
     CONFIGS.forEach(function (c) {
       var a = document.createElement('a');
       a.className = 'tc-config';
-      a.href = '/request-a-quote?config=' + c[0];
+      a.href = '../request-a-quote?config=' + c[0];
       a.dataset.num = c[0];
       a.dataset.family = c[1];
       a.dataset.piece = c[2];

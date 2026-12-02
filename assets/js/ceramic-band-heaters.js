@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
 
     var TERM = {
       pt: { name: 'Post Terminals', desc: 'Post terminals' },
@@ -50,7 +50,7 @@
       var exit = c[3] === 'one' ? '180°' : '90°';
       var a = document.createElement('a');
       a.className = 'tc-config';
-      a.href = '/request-a-quote/?config=' + c[0];
+      a.href = '../request-a-quote/?config=' + c[0];
       a.dataset.num = c[0];
       a.dataset.term = c[1];
       a.dataset.closure = c[2];

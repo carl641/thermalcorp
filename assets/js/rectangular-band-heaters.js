@@ -1,5 +1,5 @@
 (function () {
-    var IMG = '/images/';
+    var IMG = '../images/';
 
     // n, termination, description
     var CONFIGS = [
@@ -32,7 +32,7 @@
     CONFIGS.forEach(function (c) {
       var a = document.createElement('a');
       a.className = 'tc-config';
-      a.href = '/request-a-quote/?config=' + c[0];
+      a.href = '../request-a-quote/?config=' + c[0];
       a.innerHTML =
         '<div class="tc-config-img"><img decoding="async" loading="lazy" src="' + IMG + 'RBH-Config' + c[0] + '.jpg" alt="Diagram of rectangular band heater configuration ' + c[0] + '"></div>' +
         '<div class="tc-config-top"><div class="tc-config-num">' + c[0] + '</div><div class="tc-config-piece">Two-piece</div></div>' +
