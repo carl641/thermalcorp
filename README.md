@@ -35,6 +35,14 @@ Links are root-relative (`/products/`), so serve the folder from a web root.
 are standalone guide pages (styles in `assets/css/guide.css`). They are not in the menu;
 each is linked from the bottom of its product page (`/cartridge-heaters/`, `/mica-band-heaters/`).
 
+## Product catalog
+
+`/catalog/` embeds the catalog file hosted on Uploadcare
+(`https://xncqq4c8me.ucarecd.net/2febf160-5d5f-4cba-a353-5eb717704368/`) in an iframe, with an
+"Open in New Tab" fallback. To swap in a new catalog, replace that URL in `catalog/index.html` (3 places).
+Every page links to `/catalog` from the Resources menu (Downloads column and the "Most downloaded" box)
+and the footer's Resources column (`tools/footer.html`).
+
 ## Preview locally
 
 ```bash

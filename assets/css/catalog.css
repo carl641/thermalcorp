@@ -1,0 +1,63 @@
+.tc-catalog {
+  --tc-red: #e51c39;
+  --tc-red-dark: #9e1116;
+  --tc-ink: #201e1d;
+  --tc-body: #3d3a38;
+  --tc-muted: #5b5754;
+  --tc-surface: #f3f2f2;
+  --tc-divider: #d8d5d3;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-inline: 2px solid var(--tc-ink);
+  background: #fff;
+  color: var(--tc-ink);
+  font-family: "Archivo", system-ui, sans-serif;
+}
+.tc-catalog *, .tc-catalog *::before, .tc-catalog *::after { box-sizing: border-box; }
+.tc-catalog h1, .tc-catalog p { margin: 0; }
+
+.tc-catalog-head {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: 24px 48px;
+  padding: clamp(32px, 5vw, 64px) clamp(16px, 4vw, 64px);
+  border-bottom: 2px solid var(--tc-ink);
+}
+.tc-catalog-head > div:first-child { max-width: 720px; }
+.tc-catalog-kicker {
+  color: var(--tc-red); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 12px;
+}
+.tc-catalog h1 {
+  font-size: clamp(36px, 4.2vw, 58px); line-height: 1.05;
+  font-weight: 800; letter-spacing: -0.025em;
+}
+.tc-catalog-lede { margin-top: 16px; color: var(--tc-body); font-size: 18px; line-height: 1.6; }
+
+.tc-catalog-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.tc-catalog-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  height: 52px; padding: 0 26px;
+  border: 3px solid var(--tc-red); color: var(--tc-red); background: transparent;
+  font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  text-decoration: none; transition: background .15s, color .15s;
+}
+.tc-catalog-btn:hover, .tc-catalog-btn-solid { background: var(--tc-red); color: #fff; }
+.tc-catalog-btn-solid:hover { background: var(--tc-red-dark); border-color: var(--tc-red-dark); }
+.tc-catalog-btn:focus-visible { outline: 2px solid var(--tc-red); outline-offset: 2px; }
+
+.tc-catalog-viewer { background: var(--tc-surface); padding: clamp(12px, 2vw, 32px); }
+.tc-catalog-viewer iframe {
+  display: block; width: 100%; height: min(85vh, 1100px); min-height: 520px;
+  border: 1px solid var(--tc-divider); background: #fff;
+}
+.tc-catalog-note {
+  padding: 20px clamp(16px, 4vw, 64px) 40px; background: var(--tc-surface);
+  color: var(--tc-muted); font-size: 15px;
+}
+.tc-catalog-note a { color: var(--tc-red); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .tc-catalog-actions, .tc-catalog-btn { width: 100%; justify-content: center; }
+  .tc-catalog-viewer iframe { height: 75vh; min-height: 420px; }
+}
