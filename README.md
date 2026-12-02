@@ -13,6 +13,7 @@ blog/index.html, blog/N/    Blog index, 12 posts per page
 assets/css/base.css         Small reset (replaces the Hello Elementor theme)
 assets/css/header.css       Shared header + mega menu
 assets/css/<slug>.css       Per-page styles (taken from each page's custom HTML widget)
+assets/css/contact.css      Contact (/contact/) and quote request (/quote-request/) pages
 assets/css/blog.css         Blog index + post layout
 assets/js/header.js         Header: mega menu, mobile drawer
 assets/js/<slug>.js         Per-page scripts (sliders, configuration tables, order form)
@@ -33,7 +34,7 @@ Then open http://localhost:8080/.
 
 ## Known gaps carried over from the original site
 
-- `/quote` and `/contact` (used by the header buttons and nav) return 404 on the original site too, so those pages still need to be built.
 - `images/BandHeaterSpecs.png`, `images/TC-ColorCodes-1.png` and `images/TC-ColorCodes-2.png` are missing on the original site too (404). The pages already point at these paths, so you can add the files to `images/`.
 - Some blog posts link to old thermalcorporation.com pages with no equivalent here (for example `/contact/` and `/request-a-quote`). Those links still point at the live site.
+- `/contact/` and `/quote-request/` embed Jotform forms (251264105006039 and 251263937496165).
 - The order form submits to Jotform (`submit.jotform.com`), the same as the original.
