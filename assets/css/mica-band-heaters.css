@@ -279,3 +279,14 @@
     .tc-poster-actions { flex-direction: column; }
     .tc-poster-actions .tc-btn, .tc-poster-actions .tc-btn-plain { justify-content: center; }
   }
+
+  /* Complete guide link (bottom of page, after the poster) */
+  .tc-guide-link { display: grid; grid-template-columns: 1fr auto; gap: 32px 64px; align-items: center; padding: 64px; color: var(--tc-ink); text-decoration: none; }
+  .tc-guide-link:hover { background: var(--tc-surface); }
+  .tc-guide-link-copy { display: flex; flex-direction: column; gap: 12px; }
+  .tc-guide-link-title { font-size: 32px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+  .tc-guide-link-desc { margin: 0; max-width: 720px; font-size: 16px; line-height: 1.55; color: var(--tc-body); text-wrap: pretty; }
+  .tc-guide-link:hover .tc-btn { background: var(--tc-red); color: #fff; }
+  @media (max-width: 1200px) { .tc-guide-link { padding: 56px 48px; } }
+  @media (max-width: 960px) { .tc-guide-link { grid-template-columns: 1fr; padding: 48px 32px; } }
+  @media (max-width: 600px) { .tc-guide-link { padding: 40px 16px; } .tc-guide-link-title { font-size: 26px; } .tc-guide-link .tc-btn { width: 100%; justify-content: center; } }

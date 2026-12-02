@@ -114,7 +114,7 @@
 
   /* Specs + insulation */
   .tc-specs { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 2px solid var(--tc-ink); }
-  .tc-specs-col { padding: 96px 64px; display: flex; flex-direction: column; gap: 24px; }
+  .tc-specs-col { min-width: 0; padding: 96px 64px; display: flex; flex-direction: column; gap: 24px; }
   .tc-specs-col:first-child { border-right: 2px solid var(--tc-ink); }
   .tc-specs-col h2 { margin: 0; font-size: 30px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 800; text-wrap: balance; }
   .tc-specs-col h3 { margin: 16px 0 0; font-size: 18px; font-weight: 800; letter-spacing: -0.01em; }
@@ -321,7 +321,8 @@
 
   /* Sizing */
   .tc-sizing { display: grid; grid-template-columns: 1fr 440px; border-bottom: 2px solid var(--tc-ink); }
-  .tc-sizing-copy { padding: 40px 64px 96px; }
+  .tc-sizing-copy { min-width: 0; padding: 40px 64px 96px; }
+  .tc-sizing-list li > * { min-width: 0; overflow-wrap: anywhere; }
   .tc-sizing-list { list-style: none; margin: 0; padding: 0; counter-reset: s; }
   .tc-sizing-list li { counter-increment: s; display: grid; grid-template-columns: 48px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--tc-divider); font-size: 15px; line-height: 1.5; }
   .tc-sizing-list li::before { content: counter(s, decimal-leading-zero); font-size: 11px; letter-spacing: 0.14em; font-weight: 700; color: var(--tc-red); padding-top: 4px; }
@@ -359,3 +360,14 @@
     .tc-sizing-list li { grid-template-columns: 36px 1fr; font-size: 14px; }
     .tc-sizing-aside { padding: 32px 20px; }
   }
+
+  /* Complete guide link (bottom of page, after the poster) */
+  .tc-guide-link { display: grid; grid-template-columns: 1fr auto; gap: 32px 64px; align-items: center; padding: 64px; color: var(--tc-ink); text-decoration: none; }
+  .tc-guide-link:hover { background: var(--tc-surface); }
+  .tc-guide-link-copy { display: flex; flex-direction: column; gap: 12px; }
+  .tc-guide-link-title { font-size: 32px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+  .tc-guide-link-desc { margin: 0; max-width: 720px; font-size: 16px; line-height: 1.55; color: var(--tc-body); text-wrap: pretty; }
+  .tc-guide-link:hover .tc-btn { background: var(--tc-red); color: #fff; }
+  @media (max-width: 1200px) { .tc-guide-link { padding: 56px 48px; } }
+  @media (max-width: 960px) { .tc-guide-link { grid-template-columns: 1fr; padding: 48px 32px; } }
+  @media (max-width: 600px) { .tc-guide-link { padding: 40px 16px; } .tc-guide-link-title { font-size: 26px; } .tc-guide-link .tc-btn { width: 100%; justify-content: center; } }
