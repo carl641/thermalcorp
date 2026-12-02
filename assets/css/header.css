@@ -31,7 +31,9 @@
   #tc-header .tc-util-badge { padding: 3px 10px; border: 1px solid var(--tc-red); font-weight: 700; letter-spacing: 0.08em; flex-shrink: 0; }
 
   /* ── Main bar ── */
-  #tc-header .tc-site-header { border-bottom: 2px solid var(--tc-ink); background: #fff; }
+  /* 2px ink rule under the menu, matching the content section borders.
+     The mega panels and mobile drawer sit over it (top: 100%). */
+  #tc-header.tc-site-header { border-bottom: 2px solid var(--tc-ink); }
   #tc-header .tc-main-bar {
     display: flex; flex-wrap: nowrap; align-items: stretch;
     height: clamp(64px, 9vw, 104px);
@@ -127,7 +129,7 @@
 
   /* ════════ MOBILE MENU (960px and below) ════════ */
   @media (max-width: 960px) {
-    #tc-header .tc-main-bar { height: 64px; padding: 0 0 0 16px; gap: 12px; border-bottom: 2px solid var(--tc-ink); }
+    #tc-header .tc-main-bar { height: 64px; padding: 0 0 0 16px; gap: 12px; }
     #tc-header .tc-brand img { height: 32px; }
     #tc-header .tc-bar-right { margin-left: auto; gap: 0; }
     #tc-header .tc-bar-right .tc-btn-flame { height: 40px; padding: 0 16px; font-size: 12px; margin-right: 8px; }

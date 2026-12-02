@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_REV = "bd18676"  # last commit with the blog-post versions
+FOOTER = (Path(__file__).with_name("footer.html")).read_text().rstrip("\n")
 
 GUIDES = [
     {
@@ -94,7 +95,9 @@ def main():
         src = subprocess.run(["git", "show", f"{SOURCE_REV}:{g['slug']}/index.html"],
                              cwd=ROOT, capture_output=True, text=True, check=True).stdout
 
-        header = src[src.index("<!-- ============ HEADER"):src.index("<main id=\"content\">")].rstrip()
+        # Use the current shared header (from the home page), not the old revision's.
+        home = (ROOT / "index.html").read_text()
+        header = home[home.index("<!-- ============ HEADER"):home.index("<main id=\"content\">")].rstrip()
         body = src[src.index('<div class="tc-article-body">') + len('<div class="tc-article-body">'):
                    src.index('<nav class="tc-post-nav">')]
         body = body[:body.rindex("</div>")]
@@ -131,6 +134,7 @@ def main():
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="/assets/css/base.css">
   <link rel="stylesheet" href="/assets/css/header.css">
+  <link rel="stylesheet" href="/assets/css/footer.css">
   <link rel="stylesheet" href="/assets/css/guide.css">
   <script type="application/ld+json">{ld}</script>
 </head>
@@ -192,9 +196,7 @@ def main():
 
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; <span id="tc-year">2026</span> Thermal Corporation. All rights reserved.</p>
-  </footer>
+{FOOTER}
 
   <script src="/assets/js/header.js"></script>
   <script src="/assets/js/guide.js"></script>
