@@ -53,6 +53,19 @@
       if (!mobile.matches) closeAll();
     });
 
+    /* Desktop: hovering anything in the header outside a menu group
+       (Blog, Contact, logo, quote button) closes an open mega panel */
+    header.addEventListener('mouseover', function (e) {
+      if (mobile.matches || e.target.closest('.tc-nav-group')) return;
+      closeAll();
+    });
+
+    /* Keyboard: tabbing onto a plain link (Blog, Contact) closes the panels too */
+    header.addEventListener('focusin', function (e) {
+      if (mobile.matches || e.target.closest('.tc-nav-group')) return;
+      closeAll();
+    });
+
     menuBtn.addEventListener('click', function () {
       setMenu(!header.classList.contains('tc-menu-open'));
     });

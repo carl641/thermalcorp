@@ -2,7 +2,7 @@
 
 usage: python3 -I build.py <src_dir> <out_dir>
 """
-import html as htmlmod, json, os, re, sys, urllib.parse, subprocess, time
+import html as htmlmod, json, os, pathlib, re, sys, urllib.parse, subprocess, time
 from email.utils import format_datetime
 from datetime import datetime
 
@@ -176,8 +176,6 @@ button, input, select, textarea { font: inherit; }
 table { border-collapse: collapse; border-spacing: 0; width: 100%; }
 .screen-reader-text { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(1px,1px,1px,1px); white-space: nowrap; word-wrap: normal !important; }
 .skip-link:focus { clip: auto; width: auto; height: auto; top: 8px; left: 8px; z-index: 100000; padding: 12px 20px; background: #fff; color: #201e1d; font-weight: 700; }
-.site-footer { padding: 32px 16px; text-align: center; font-size: 14px; color: #666; border-top: 1px solid #eee; }
-.site-footer p { margin: 0; }
 """
 write('assets/css/base.css', BASE_CSS)
 
@@ -185,8 +183,10 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
          '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">')
 
+FOOTER = (pathlib.Path(__file__).with_name('footer.html')).read_text().rstrip('\n')
+
 def page(title, desc, body, css_files=(), js_files=(), extra_head=''):
-    css = '\n'.join(f'  <link rel="stylesheet" href="{c}">' for c in ('/assets/css/base.css', '/assets/css/header.css', *css_files))
+    css = '\n'.join(f'  <link rel="stylesheet" href="{c}">' for c in ('/assets/css/base.css', '/assets/css/header.css', '/assets/css/footer.css', *css_files))
     js = '\n'.join(f'  <script src="{j}"></script>' for j in ('/assets/js/header.js', *js_files))
     meta = f'\n  <meta name="description" content="{htmlmod.escape(desc, quote=True)}">' if desc else ''
     return f"""<!DOCTYPE html>
@@ -208,9 +208,7 @@ def page(title, desc, body, css_files=(), js_files=(), extra_head=''):
 {body}
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; <span id="tc-year">{datetime.now().year}</span> Thermal Corporation. All rights reserved.</p>
-  </footer>
+{FOOTER.replace('2026', str(datetime.now().year))}
 
 {js}
 </body>
