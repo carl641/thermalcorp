@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Termination &amp; Lead Options &#8211; My WordPress</title>
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/header.css">
+  <link rel="stylesheet" href="/assets/css/termination-lead-options.css">
+</head>
+<body>
+  <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="tc-site-header" id="tc-header">
+  <div class="tc-util-bar">
+    <strong>MADE IN THE USA · SINCE 1969</strong>
+    <div class="tc-util-right">
+      <span>sales@thermalcorp.com</span>
+      <strong>(800) 633-2962</strong>
+      <span class="tc-util-badge">SINCE 1969</span>
+    </div>
+  </div>
+
+  <div class="tc-main-bar">
+    <a class="tc-brand" href="/">
+      <img src="/images/2026-Thermal-Corporation-Logo-2-1.png" alt="Thermal Corporation">
+    </a>
+
+    <div class="tc-nav-scroll" id="tc-mobile-menu">
+      <nav class="tc-nav-items" aria-label="Main">
+
+        <!-- PRODUCTS
+             Removed: Finned Strip Heaters, Spring Bands, Immersion & Process,
+             Nozzle Band Heaters, Temperature Controllers. -->
+        <div class="tc-nav-group" data-menu="products">
+          <a class="tc-nav-item" href="/products/">Products</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-products" aria-label="Show Products menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-products">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Band Heaters</div>
+              <div class="tc-mega-links">
+                <a href="/mica-band-heaters/">Mica Band Heaters</a>
+                <a href="/ceramic-band-heaters/">Ceramic Band Heaters</a>
+                <a href="/rectangular-band-heaters/">Rectangular Band Heaters</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/strip-heaters/">Strip Heaters</a>
+              <a class="tc-mega-kicker" href="/cartridge-heaters/">Cartridge Heaters</a>
+              <div class="tc-mega-kicker" style="margin-top:8px">Sensing &amp; Control</div>
+              <div class="tc-mega-links">
+                <a href="/thermocouples-rtds/">Thermocouples &amp; RTDs</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/accessories/">Heating Accessories</a>
+            </div>
+            <div class="tc-mega-feature tc-red">
+              <div class="tc-kicker">Fastest route</div>
+              <div class="tc-headline">Know the part number? Quote it in a minute.</div>
+              <a class="tc-btn-flame tc-on-red" href="/quote">Start a Quote
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESOURCES — How to Order links point to sections on the
+             ordering page. Change /how-to-order/ if that page uses a different slug. -->
+        <div class="tc-nav-group" data-menu="resources">
+          <a class="tc-nav-item" href="/resources">Resources</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-resources" aria-label="Show Resources menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-resources">
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/how-to-order/">How to Order &rarr;</a>
+              <div class="tc-mega-links">
+                <a href="/how-to-order/#how-to-place-an-order">How to Place an Order</a>
+                <a href="/files/Thermal-Credit-Application.pdf" target="_blank" rel="noopener">Credit Application <span class="tc-file-tag">PDF</span></a>
+                <a href="/how-to-order/#faq">FAQ</a>
+                <a href="/how-to-order/#terms-and-conditions">Terms &amp; Conditions</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Technical References</div>
+              <div class="tc-mega-links">
+                <a href="/sizing-watt-density/">Sizing &amp; Watt Density</a>
+                <a href="/termination-lead-options/">Termination &amp; Lead Options</a>
+                <a href="/thermocouple-rtd-reference/">Thermocouple &amp; RTD Reference</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Downloads &amp; Articles</div>
+              <div class="tc-mega-links">
+                <a href="#">Product Catalog</a>
+                <a href="#">Articles and Videos</a>
+                <a href="#">Request a physical copy of our product catalog</a>
+              </div>
+            </div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Most downloaded</div>
+              <div class="tc-headline">Product Catalog</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="tc-nav-group" data-menu="company">
+          <a class="tc-nav-item" href="/company">Company</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-company" aria-label="Show Company menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-company">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">About</div>
+              <div class="tc-mega-links">
+                <a href="/about">About Us</a>
+                <a href="#">Leave Feedback</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Industries We Serve</div>
+              <div class="tc-mega-links">
+                <a href="/industries#plastics">Plastics</a>
+                <a href="/industries#packaging-converting">Packaging &amp; Converting</a>
+                <a href="/industries#foundry-refractory-heat-treat">Foundry, Refractory &amp; Heat Treat</a>
+                <a href="/industries#food-processing">Food Processing</a>
+                <a href="/industries#rubber-composites">Rubber &amp; Composites</a>
+                <a href="/industries#aerospace-defense">Aerospace &amp; Defense</a>
+              </div>
+            </div>
+            <div class="tc-mega-col"></div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Talk to us</div>
+              <div style="font-size:15px; line-height:1.5">Nationwide shipping<br>sales@thermalcorp.com</div>
+              <div style="font-size:15px; font-weight:700">(800) 633-2962</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="tc-nav-item" href="/blog">Blog</a>
+        <a class="tc-nav-item" href="/contact">Contact</a>
+      </nav>
+
+      <!-- Mobile drawer footer (hidden on desktop) -->
+      <div class="tc-drawer-foot">
+        <div class="tc-kicker">Talk to an engineer</div>
+        <a class="tc-drawer-phone" href="tel:+18006332962">(800) 633-2962</a>
+        <a class="tc-drawer-email" href="mailto:sales@thermalcorp.com">sales@thermalcorp.com</a>
+        <a class="tc-btn-flame" href="/quote">Request a Quote
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="tc-bar-right">
+      <div class="tc-phone-block">
+        <div class="tc-label">Talk to an engineer</div>
+        <div class="tc-number">(800) 633-2962</div>
+      </div>
+      <a class="tc-btn-flame" href="/quote" aria-label="Request a Quote">
+        <span class="tc-btn-label">Request a Quote</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="flex-shrink:0" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <button class="tc-menu-toggle" type="button" aria-expanded="false" aria-controls="tc-mobile-menu" aria-label="Open menu">
+        <span class="tc-burger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="content">
+<!-- Thermal Corporation — Termination & Lead Options page content (no header or footer) -->
+<!-- Suggested URL: /resources/terminations -->
+<!-- Product-line links point at the Options section of each product page (#options).
+     If those sections use a different id, find and replace "#options" in this file. -->
+
+
+<article class="tc-term" aria-labelledby="tc-term-title">
+
+  <!-- INTRODUCTION -->
+  <section class="tc-term-hero" aria-labelledby="tc-term-title">
+    <div class="tc-term-intro">
+      <div class="tc-term-flame" aria-hidden="true"></div>
+
+      <p class="tc-term-kicker">Resources &middot; Terminations &amp; leads</p>
+
+      <h1 id="tc-term-title">Termination and lead options, side by side.</h1>
+
+      <p>
+        Every heater we build can be adapted: how it connects, how it
+        clamps, and where a probe gets in. This page puts the options for
+        every product line in one place, so you can see which lines offer
+        what without opening six pages.
+      </p>
+
+      <p>
+        The diagrams are on the product pages. Each product line below
+        links straight to its options.
+      </p>
+
+      <nav aria-label="On this page">
+        <ul class="tc-term-jump">
+          <li><a href="#lines">By product line</a></li>
+          <li><a href="#compare">Compare options</a></li>
+          <li><a href="#single">Cartridge &amp; probes</a></li>
+          <li><a href="#dimensions">Dimensions</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="tc-term-rule">
+      <p class="tc-term-kicker">Before you order</p>
+
+      <h2>Leads or post terminals?</h2>
+
+      <dl class="tc-term-pair">
+        <div class="tc-term-pair-item">
+          <dt>Leads</dt>
+          <dd>
+            Require a length and a protection type: bare, stainless
+            overbraid, or stainless hose.
+          </dd>
+        </div>
+
+        <div class="tc-term-pair-item">
+          <dt>Post terminals</dt>
+          <dd>Require neither.</dd>
+        </div>
+      </dl>
+
+      <p class="tc-term-key">
+        A part description that is complete without a lead spec is a
+        post-terminal part.
+      </p>
+
+      <p class="tc-term-aside">
+        Leave the lead length or protection off a lead-wire heater and the
+        quote will come back wrong. It is the most common mistake we see.
+      </p>
+    </div>
+  </section>
+
+  <!-- OPTIONS BY PRODUCT LINE -->
+  <section class="tc-term-lines" id="lines" aria-labelledby="tc-term-lines-title">
+
+    <div class="tc-term-heading">
+      <div class="tc-term-flame" aria-hidden="true"></div>
+      <p class="tc-term-kicker">By product line</p>
+      <h2 id="tc-term-lines-title">Go straight to a product&rsquo;s options.</h2>
+    </div>
+
+    <ul class="tc-term-line-grid">
+
+      <li>
+        <a class="tc-term-line" href="/mica-band-heaters/#options">
+          <span class="tc-term-line-name">Mica band heaters</span>
+          <span class="tc-term-line-count">23 options</span>
+          <span class="tc-term-line-go">Options and diagrams <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+
+      <li>
+        <a class="tc-term-line" href="/ceramic-band-heaters/#options">
+          <span class="tc-term-line-name">Ceramic band heaters</span>
+          <span class="tc-term-line-count">13 options</span>
+          <span class="tc-term-line-go">Options and diagrams <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+
+      <li>
+        <a class="tc-term-line" href="/rectangular-band-heaters/#options">
+          <span class="tc-term-line-name">Rectangular band heaters</span>
+          <span class="tc-term-line-count">14 options</span>
+          <span class="tc-term-line-go">Options and diagrams <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+
+      <li>
+        <a class="tc-term-line" href="/strip-heaters/#options">
+          <span class="tc-term-line-name">Strip heaters</span>
+          <span class="tc-term-line-count">11 options</span>
+          <span class="tc-term-line-go">Options and diagrams <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+
+      <li>
+        <a class="tc-term-line" href="/cartridge-heaters/#options">
+          <span class="tc-term-line-name">Cartridge heaters</span>
+          <span class="tc-term-line-count">14 options</span>
+          <span class="tc-term-line-go">Options and diagrams <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+
+      <li>
+        <a class="tc-term-line" href="/thermocouples-rtds/#options">
+          <span class="tc-term-line-name">Thermocouples &amp; RTDs</span>
+          <span class="tc-term-line-count">3 options</span>
+          <span class="tc-term-line-go">Options and diagrams <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- CROSS-LINE COMPARISON -->
+  <section class="tc-term-compare" id="compare" aria-labelledby="tc-term-compare-title">
+
+    <div class="tc-term-heading">
+      <div class="tc-term-flame" aria-hidden="true"></div>
+      <p class="tc-term-kicker">Compare options</p>
+      <h2 id="tc-term-compare-title">Which product lines offer which option.</h2>
+
+      <p>
+        Options that appear on more than one product line are listed once,
+        with the configurations and limits that apply to each line.
+      </p>
+    </div>
+
+    <p class="tc-term-legend">
+      <span class="tc-term-legend-wide">
+        <span class="tc-term-dot" aria-hidden="true"></span>
+        Listed for that product line. No mark means it is not listed there. If you need it anyway, ask us.
+      </span>
+      <span class="tc-term-legend-narrow">
+        Each option shows the product lines it is listed for. If yours is
+        missing, ask us.
+      </span>
+    </p>
+
+    <div class="tc-term-group">
+      <h3 class="tc-term-group-title" id="tc-term-g-terminals">Terminals and leads</h3>
+
+      <table class="tc-term-matrix" aria-labelledby="tc-term-g-terminals">
+        <thead>
+          <tr>
+            <th scope="col" class="tc-term-col-opt">Option</th>
+            <th scope="col"><a href="/mica-band-heaters/#options" aria-label="Mica band heaters options">Mica band</a></th>
+            <th scope="col"><a href="/ceramic-band-heaters/#options" aria-label="Ceramic band heaters options">Ceramic band</a></th>
+            <th scope="col"><a href="/rectangular-band-heaters/#options" aria-label="Rectangular band heaters options">Rectangular band</a></th>
+            <th scope="col"><a href="/strip-heaters/#options" aria-label="Strip heaters options">Strip</a></th>
+            <th scope="col"><a href="/cartridge-heaters/#options" aria-label="Cartridge heaters options">Cartridge</a></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Low Profile Terminals</span>
+              <span class="tc-term-opt-desc">Low profile terminals are available on all heaters with post terminals.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Non-Standard Location of Leads or Terminals</span>
+              <span class="tc-term-opt-desc">Leads or terminals may be located at any reasonable place along the heater for applications where standard connections may be inaccessible.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Copper Elbow with Stainless Steel Hose</span>
+              <span class="tc-term-opt-desc">Stainless steel flexible hose soldered to elbow. Specify orientation of elbow to heater when ordering.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">3/8&quot; hose. Configurations 415, 514, 520, 521, 538, 544, and 545.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Some configurations.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">3/8&quot; hose. Configuration 415 only.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">3/8&quot; hose. Configuration 014.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Copper Elbow with Stainless Steel Overbraid</span>
+              <span class="tc-term-opt-desc">Stainless steel overbraid crimped to elbow. Specify orientation of elbow to heater when ordering.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">3/8&quot; overbraid. Configurations 415, 516, 517, 518, 519, 520, 536, 546, and 547.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Some configurations.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">3/8&quot; overbraid. Configuration 415 only.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Braid attached to elbow. Configuration 016.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Strain Relief Spring</span>
+              <span class="tc-term-opt-desc">Strain relief spring that goes over stainless steel overbraid (approximately 4&quot; coverage from where leads exit heater).</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Configurations 417, 516, 517, 518, 519, 536, 546, and 547.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Configurations 616, 617, 618, 619, 622, and 623.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Configuration 417 only.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Cartridge"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Used in conjunction with braid, for applications with lead movement. Most cartridge heater outside diameters.</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Ground Terminals or Ground Wire</span>
+              <span class="tc-term-opt-desc">May be added to most configurations.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">As custom designed heaters.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">On custom made items.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Cartridge"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Ground wire.</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">3 Phase or Dual Voltage</span>
+              <span class="tc-term-opt-desc">Available on most heaters with leads or post terminals. Some restrictions, such as minimum size, do exist.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Custom heaters.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Cartridge"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">3-phase (Style 3PH), for high amp applications.</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tc-term-group">
+      <h3 class="tc-term-group-title" id="tc-term-g-boxes">Boxes and connectors</h3>
+
+      <table class="tc-term-matrix" aria-labelledby="tc-term-g-boxes">
+        <thead>
+          <tr>
+            <th scope="col" class="tc-term-col-opt">Option</th>
+            <th scope="col"><a href="/mica-band-heaters/#options" aria-label="Mica band heaters options">Mica band</a></th>
+            <th scope="col"><a href="/ceramic-band-heaters/#options" aria-label="Ceramic band heaters options">Ceramic band</a></th>
+            <th scope="col"><a href="/rectangular-band-heaters/#options" aria-label="Rectangular band heaters options">Rectangular band</a></th>
+            <th scope="col"><a href="/strip-heaters/#options" aria-label="Strip heaters options">Strip</a></th>
+            <th scope="col"><a href="/cartridge-heaters/#options" aria-label="Cartridge heaters options">Cartridge</a></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Terminal Box</span>
+              <span class="tc-term-opt-desc">Available for most configurations with post terminals.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Box may be attached to strap or to heater.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Box is attached directly to heater.</span></td>
+            <td class="tc-term-yes" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">3 Phase and Dual Voltage T-Boxes</span>
+              <span class="tc-term-opt-desc">Available on most configurations that have post terminals side by side.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">One-piece heaters: 3&quot; heater inside diameter, 3&quot; width. Two-piece heaters: 3&quot; width.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">European Connector</span>
+              <span class="tc-term-opt-desc">Two-pole cup type European plug available on most configurations. Some restrictions, such as minimum heater inside diameter and minimum width, do exist.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Minimum length and minimum width apply.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Cup-style plug. Some limitations do exist.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Plugs</span>
+              <span class="tc-term-opt-desc">Can be attached to most configurations. Please specify your plug when ordering.</span>
+            </th>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Cartridge"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tc-term-group">
+      <h3 class="tc-term-group-title" id="tc-term-g-clamping">Clamping and closure</h3>
+
+      <table class="tc-term-matrix" aria-labelledby="tc-term-g-clamping">
+        <thead>
+          <tr>
+            <th scope="col" class="tc-term-col-opt">Option</th>
+            <th scope="col"><a href="/mica-band-heaters/#options" aria-label="Mica band heaters options">Mica band</a></th>
+            <th scope="col"><a href="/ceramic-band-heaters/#options" aria-label="Ceramic band heaters options">Ceramic band</a></th>
+            <th scope="col"><a href="/rectangular-band-heaters/#options" aria-label="Rectangular band heaters options">Rectangular band</a></th>
+            <th scope="col"><a href="/strip-heaters/#options" aria-label="Strip heaters options">Strip</a></th>
+            <th scope="col"><a href="/cartridge-heaters/#options" aria-label="Cartridge heaters options">Cartridge</a></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Latch and Trunnion</span>
+              <span class="tc-term-opt-desc">Add a latch and trunnion closure system to any band heater configuration. Allows for quick closing of the heater and eliminates the time-consuming process of starting a bolt into a threaded barrel nut.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Flange Closure</span>
+              <span class="tc-term-opt-desc">Available with leads or post terminals. Available for both one or two piece band heaters.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Standard Clamping Strap</span>
+              <span class="tc-term-opt-desc">All heaters over 3&quot; wide will automatically be furnished with more than one strap.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Low Profile Strap</span>
+              <span class="tc-term-opt-desc">Low profile strap is standard for bands with the 500 or 550 configurations.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Incorporated Strap</span>
+              <span class="tc-term-opt-desc">Clamping strap is built-in as an integral part of the heater. Wider heaters will require more than one strap. Heater inside diameter must be at least 3&quot;.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Clamping Strap with Pads</span>
+              <span class="tc-term-opt-desc">Used with partial bands when straps are attached to barrel.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Monel Strap</span>
+              <span class="tc-term-opt-desc">Monel straps are available for any band heater configuration with straps. Monel is resistant to corrosion and acids. Useful in caustic atmospheres.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Spring Clamps</span>
+              <span class="tc-term-opt-desc">Recommended for applications with larger barrel outside diameters to ensure adequate clamping action.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Above 10&quot; heater inside diameter.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Spring clamps or screws. 10&quot; or greater.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tc-term-group">
+      <h3 class="tc-term-group-title" id="tc-term-g-access">Probe access</h3>
+
+      <table class="tc-term-matrix" aria-labelledby="tc-term-g-access">
+        <thead>
+          <tr>
+            <th scope="col" class="tc-term-col-opt">Option</th>
+            <th scope="col"><a href="/mica-band-heaters/#options" aria-label="Mica band heaters options">Mica band</a></th>
+            <th scope="col"><a href="/ceramic-band-heaters/#options" aria-label="Ceramic band heaters options">Ceramic band</a></th>
+            <th scope="col"><a href="/rectangular-band-heaters/#options" aria-label="Rectangular band heaters options">Rectangular band</a></th>
+            <th scope="col"><a href="/strip-heaters/#options" aria-label="Strip heaters options">Strip</a></th>
+            <th scope="col"><a href="/cartridge-heaters/#options" aria-label="Cartridge heaters options">Cartridge</a></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Extra Wide Gap</span>
+              <span class="tc-term-opt-desc">Available on most heaters as a less expensive alternative to holes for thermocouple probe access. Some restrictions apply for heaters with mounting flanges. Please specify &quot;G&quot; dimension when ordering.</span>
+            </th>
+            <td class="tc-term-yes tc-term-noted" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Standard gap is 5/16&quot;.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Standard gap is 1/2&quot;.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Holes or Notches</span>
+              <span class="tc-term-opt-desc">Any reasonable size and location is available on custom designed heaters.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes tc-term-noted" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span><span class="tc-term-note">Available on any custom heater.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Bayonet Adapter Attached to Heater</span>
+              <span class="tc-term-opt-desc">A standard bayonet adapter is soldered to a bracket then attached to the heater above a 3/8&quot; diameter hole. Specify adapter length when ordering.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tc-term-group">
+      <h3 class="tc-term-group-title" id="tc-term-g-sheath">Sheath and shape</h3>
+
+      <table class="tc-term-matrix" aria-labelledby="tc-term-g-sheath">
+        <thead>
+          <tr>
+            <th scope="col" class="tc-term-col-opt">Option</th>
+            <th scope="col"><a href="/mica-band-heaters/#options" aria-label="Mica band heaters options">Mica band</a></th>
+            <th scope="col"><a href="/ceramic-band-heaters/#options" aria-label="Ceramic band heaters options">Ceramic band</a></th>
+            <th scope="col"><a href="/rectangular-band-heaters/#options" aria-label="Rectangular band heaters options">Rectangular band</a></th>
+            <th scope="col"><a href="/strip-heaters/#options" aria-label="Strip heaters options">Strip</a></th>
+            <th scope="col"><a href="/cartridge-heaters/#options" aria-label="Cartridge heaters options">Cartridge</a></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Stainless Steel Sheath</span>
+              <span class="tc-term-opt-desc">For food processing applications, stainless steel construction is available.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-yes" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Monel Sheath</span>
+              <span class="tc-term-opt-desc">For caustic atmospheres, a Monel construction is available.</span>
+            </th>
+            <td class="tc-term-yes" data-line="Mica band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Rectangular band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">Vented Outer Sheath</span>
+              <span class="tc-term-opt-desc">Vented band heaters are used for high temperature heating and cooling extrusion processes.</span>
+            </th>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Ceramic band"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+          <tr>
+            <th scope="row" class="tc-term-opt">
+              <span class="tc-term-opt-name">90° Bend</span>
+              <span class="tc-term-opt-desc">Strip heaters may be custom bent for your application.</span>
+            </th>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+            <td class="tc-term-yes" data-line="Strip"><span class="tc-term-dot" aria-hidden="true"></span><span class="tc-term-sr">Available.</span></td>
+            <td class="tc-term-no"><span class="tc-term-sr">Not listed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+  <!-- SINGLE-LINE OPTIONS -->
+  <section class="tc-term-single" id="single" aria-labelledby="tc-term-single-title">
+
+    <div class="tc-term-single-block">
+      <div class="tc-term-heading">
+        <div class="tc-term-flame" aria-hidden="true"></div>
+        <p class="tc-term-kicker">Cartridge heaters only</p>
+        <h2 id="tc-term-single-title">Options specific to cartridge heaters.</h2>
+
+        <p>
+          Eight more options, on top of the four in the comparison above.
+          Each can be added to any lead style, unless noted.
+        </p>
+
+        <p>
+          <a href="/cartridge-heaters/#options">Cartridge heater options and diagrams</a>
+        </p>
+      </div>
+
+      <ul class="tc-term-items">
+
+          <li class="tc-term-item">
+            <h4>Mounting Flanges <span class="tc-term-code">Style MF</span></h4>
+            <p>Mounting flanges, made by your specifications, may be brazed to heater at your insertion length. Available with any configuration. Flange material is 1/16&quot; thick.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Threaded Fittings <span class="tc-term-code">Style TF</span></h4>
+            <p>Threaded fittings provide fast, removable installation into a threaded hole. Silicone potting moisture seals can also be used in conjunction with the threaded fitting option. When ordering, specify brass fitting (Style TFB) or stainless steel fitting (Style TFS), unheated length, and if needed, water-tight.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Distributed Wattage <span class="tc-term-code">Style DW</span></h4>
+            <p>Distributed wattage concentrates extra heat where it is needed. Useful to compensate for high heat losses along the edges of heated parts. Can have as many zones as watt density allows. When ordering, specify number of zones, zone lengths, and wattage distribution.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Multi-Zone <span class="tc-term-code">Style MZ</span></h4>
+            <p>For controlled heat zones. May have up to three independent zones. Can be added to Style CL, Style SB, Style SH, and Style SL.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Internal End Thermocouple <span class="tc-term-code">Style JC / KC</span></h4>
+            <p>Internal thermocouple junction is located at the end disc to monitor the material flow past the end of the heater. Comes grounded unless specified to be ungrounded. JC specifies type &quot;J&quot; thermocouple. KC specifies type &quot;K&quot; thermocouple.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Internal Sheath Thermocouple <span class="tc-term-code">Style JB / KB</span></h4>
+            <p>Internal thermocouple junction is located adjacent to the inside heater sheath to monitor the part temperature. Comes grounded unless specified to be ungrounded. JB specifies type &quot;J&quot; thermocouple. KB specifies type &quot;K&quot; thermocouple.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Double Fitting</h4>
+            <p>Used as a removal method. Offered in most cartridge heater outside diameters.</p>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Threaded Knockout</h4>
+            <p>Used as a removal method. Can be added to all configurations.</p>
+          </li>
+
+      </ul>
+    </div>
+
+    <div class="tc-term-single-block">
+      <div class="tc-term-heading">
+        <div class="tc-term-flame" aria-hidden="true"></div>
+        <p class="tc-term-kicker">Thermocouples &amp; RTDs</p>
+        <h2>Options for plastic probes.</h2>
+
+        <p>Add to plug, cable or hose configurations.</p>
+
+        <p>
+          <a href="/thermocouples-rtds/#options">Thermocouple and RTD options and diagrams</a>
+        </p>
+      </div>
+
+      <ul class="tc-term-items tc-term-items--plain">
+
+          <li class="tc-term-item">
+            <h4>Cable Clamp Added to Plugs</h4>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Mini Plug in Place of Standard Plug</h4>
+          </li>
+
+          <li class="tc-term-item">
+            <h4>Conduit Connector Added to Cable or Metal Hose</h4>
+          </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <!-- REFERENCE DIMENSIONS -->
+  <section class="tc-term-dims" id="dimensions" aria-labelledby="tc-term-dims-title">
+
+    <div class="tc-term-heading">
+      <div class="tc-term-flame" aria-hidden="true"></div>
+      <p class="tc-term-kicker">Reference dimensions</p>
+      <h2 id="tc-term-dims-title">The standard numbers.</h2>
+
+      <p>
+        What you get unless the order says otherwise.
+      </p>
+    </div>
+
+    <div class="tc-term-dim-grid">
+      <div class="tc-term-dim">
+        <h3>Terminal height</h3>
+
+        <dl>
+          <div class="tc-term-dim-row">
+            <dt>Standard</dt>
+            <dd>13/16&quot;</dd>
+          </div>
+
+          <div class="tc-term-dim-row">
+            <dt>Low profile</dt>
+            <dd>3/8&quot;</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="tc-term-dim">
+        <h3>Standard gap</h3>
+
+        <dl>
+          <div class="tc-term-dim-row">
+            <dt>One-piece</dt>
+            <dd>5/16&quot;</dd>
+          </div>
+
+          <div class="tc-term-dim-row">
+            <dt>Two-piece</dt>
+            <dd>3/16&quot;</dd>
+          </div>
+
+          <div class="tc-term-dim-row">
+            <dt>Ceramic</dt>
+            <dd>1/2&quot;</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="tc-term-dim">
+        <h3>Lead length tolerance</h3>
+
+        <dl>
+          <div class="tc-term-dim-row">
+            <dt>Up to 72&quot;</dt>
+            <dd>&plusmn; 1&quot;</dd>
+          </div>
+
+          <div class="tc-term-dim-row">
+            <dt>Over 72&quot;</dt>
+            <dd>&plusmn; 2%</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- FURTHER READING -->
+  <nav class="tc-term-more" aria-labelledby="tc-term-more-title">
+    <p class="tc-term-kicker" id="tc-term-more-title">Keep reading</p>
+
+    <ul>
+      <li><a href="/resources/sizing">Sizing &amp; watt density</a></li>
+      <li><a href="/resources">All resources</a></li>
+      <li><a href="/products/">All products</a></li>
+    </ul>
+  </nav>
+
+  <!-- CALL TO ACTION -->
+  <section class="tc-term-cta" aria-labelledby="tc-term-cta-title">
+    <div>
+      <div class="tc-term-flame" aria-hidden="true"></div>
+      <h2 id="tc-term-cta-title">Tell us how it connects.</h2>
+    </div>
+
+    <div class="tc-term-cta-text">
+      <p>
+        Send the configuration, leads or post terminals, and for leads the
+        length and protection. We will tell you which options apply.
+      </p>
+
+      <a class="tc-term-button" href="/quote">Start a quote</a>
+
+      <p class="tc-term-cta-contact">
+        Or call <a href="tel:+18006332962">1-800-633-2962</a> or email
+        <a href="mailto:sales@thermalcorp.com">sales@thermalcorp.com</a>.
+      </p>
+    </div>
+  </section>
+
+</article>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="tc-year">2026</span> Thermal Corporation. All rights reserved.</p>
+  </footer>
+
+  <script src="/assets/js/header.js"></script>
+</body>
+</html>

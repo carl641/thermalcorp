@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thermocouples &amp; RTDs &#8211; My WordPress</title>
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/header.css">
+  <link rel="stylesheet" href="/assets/css/thermocouples-rtds.css">
+</head>
+<body>
+  <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="tc-site-header" id="tc-header">
+  <div class="tc-util-bar">
+    <strong>MADE IN THE USA · SINCE 1969</strong>
+    <div class="tc-util-right">
+      <span>sales@thermalcorp.com</span>
+      <strong>(800) 633-2962</strong>
+      <span class="tc-util-badge">SINCE 1969</span>
+    </div>
+  </div>
+
+  <div class="tc-main-bar">
+    <a class="tc-brand" href="/">
+      <img src="/images/2026-Thermal-Corporation-Logo-2-1.png" alt="Thermal Corporation">
+    </a>
+
+    <div class="tc-nav-scroll" id="tc-mobile-menu">
+      <nav class="tc-nav-items" aria-label="Main">
+
+        <!-- PRODUCTS
+             Removed: Finned Strip Heaters, Spring Bands, Immersion & Process,
+             Nozzle Band Heaters, Temperature Controllers. -->
+        <div class="tc-nav-group" data-menu="products">
+          <a class="tc-nav-item" href="/products/">Products</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-products" aria-label="Show Products menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-products">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Band Heaters</div>
+              <div class="tc-mega-links">
+                <a href="/mica-band-heaters/">Mica Band Heaters</a>
+                <a href="/ceramic-band-heaters/">Ceramic Band Heaters</a>
+                <a href="/rectangular-band-heaters/">Rectangular Band Heaters</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/strip-heaters/">Strip Heaters</a>
+              <a class="tc-mega-kicker" href="/cartridge-heaters/">Cartridge Heaters</a>
+              <div class="tc-mega-kicker" style="margin-top:8px">Sensing &amp; Control</div>
+              <div class="tc-mega-links">
+                <a href="/thermocouples-rtds/">Thermocouples &amp; RTDs</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/accessories/">Heating Accessories</a>
+            </div>
+            <div class="tc-mega-feature tc-red">
+              <div class="tc-kicker">Fastest route</div>
+              <div class="tc-headline">Know the part number? Quote it in a minute.</div>
+              <a class="tc-btn-flame tc-on-red" href="/quote">Start a Quote
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESOURCES — How to Order links point to sections on the
+             ordering page. Change /how-to-order/ if that page uses a different slug. -->
+        <div class="tc-nav-group" data-menu="resources">
+          <a class="tc-nav-item" href="/resources">Resources</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-resources" aria-label="Show Resources menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-resources">
+            <div class="tc-mega-col">
+              <a class="tc-mega-kicker" href="/how-to-order/">How to Order &rarr;</a>
+              <div class="tc-mega-links">
+                <a href="/how-to-order/#how-to-place-an-order">How to Place an Order</a>
+                <a href="/files/Thermal-Credit-Application.pdf" target="_blank" rel="noopener">Credit Application <span class="tc-file-tag">PDF</span></a>
+                <a href="/how-to-order/#faq">FAQ</a>
+                <a href="/how-to-order/#terms-and-conditions">Terms &amp; Conditions</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Technical References</div>
+              <div class="tc-mega-links">
+                <a href="/sizing-watt-density/">Sizing &amp; Watt Density</a>
+                <a href="/termination-lead-options/">Termination &amp; Lead Options</a>
+                <a href="/thermocouple-rtd-reference/">Thermocouple &amp; RTD Reference</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Downloads &amp; Articles</div>
+              <div class="tc-mega-links">
+                <a href="#">Product Catalog</a>
+                <a href="#">Articles and Videos</a>
+                <a href="#">Request a physical copy of our product catalog</a>
+              </div>
+            </div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Most downloaded</div>
+              <div class="tc-headline">Product Catalog</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="tc-nav-group" data-menu="company">
+          <a class="tc-nav-item" href="/company">Company</a>
+          <button class="tc-sub-toggle" type="button" aria-expanded="false" aria-controls="tc-mega-company" aria-label="Show Company menu">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="tc-mega" id="tc-mega-company">
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">About</div>
+              <div class="tc-mega-links">
+                <a href="/about">About Us</a>
+                <a href="#">Leave Feedback</a>
+              </div>
+            </div>
+            <div class="tc-mega-col">
+              <div class="tc-mega-kicker">Industries We Serve</div>
+              <div class="tc-mega-links">
+                <a href="/industries#plastics">Plastics</a>
+                <a href="/industries#packaging-converting">Packaging &amp; Converting</a>
+                <a href="/industries#foundry-refractory-heat-treat">Foundry, Refractory &amp; Heat Treat</a>
+                <a href="/industries#food-processing">Food Processing</a>
+                <a href="/industries#rubber-composites">Rubber &amp; Composites</a>
+                <a href="/industries#aerospace-defense">Aerospace &amp; Defense</a>
+              </div>
+            </div>
+            <div class="tc-mega-col"></div>
+            <div class="tc-mega-feature tc-gray">
+              <div class="tc-kicker">Talk to us</div>
+              <div style="font-size:15px; line-height:1.5">Nationwide shipping<br>sales@thermalcorp.com</div>
+              <div style="font-size:15px; font-weight:700">(800) 633-2962</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="tc-nav-item" href="/blog">Blog</a>
+        <a class="tc-nav-item" href="/contact">Contact</a>
+      </nav>
+
+      <!-- Mobile drawer footer (hidden on desktop) -->
+      <div class="tc-drawer-foot">
+        <div class="tc-kicker">Talk to an engineer</div>
+        <a class="tc-drawer-phone" href="tel:+18006332962">(800) 633-2962</a>
+        <a class="tc-drawer-email" href="mailto:sales@thermalcorp.com">sales@thermalcorp.com</a>
+        <a class="tc-btn-flame" href="/quote">Request a Quote
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="tc-bar-right">
+      <div class="tc-phone-block">
+        <div class="tc-label">Talk to an engineer</div>
+        <div class="tc-number">(800) 633-2962</div>
+      </div>
+      <a class="tc-btn-flame" href="/quote" aria-label="Request a Quote">
+        <span class="tc-btn-label">Request a Quote</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="flex-shrink:0" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <button class="tc-menu-toggle" type="button" aria-expanded="false" aria-controls="tc-mobile-menu" aria-label="Open menu">
+        <span class="tc-burger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="content">
+<!-- ============================================================
+  Thermal Corporation — Thermocouples & RTDs page content (no header / footer)
+  Replaces the content of /thermocouples-rtds-2/
+  Standalone vanilla HTML/CSS/JS for developer handoff.
+  Shares tokens + base components with the Mica, Ceramic, Rectangular,
+  Strip and Cartridge pages (.tc-*).
+  Image paths are root-relative (/images/...)
+  so they resolve on any assigned domain.
+============================================================ -->
+
+
+<main class="tc-content">
+
+  <!-- BREADCRUMB -->
+  <nav class="tc-crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a><span>/</span><a href="/products/">Products</a><span>/</span><strong>Thermocouples &amp; RTDs</strong>
+  </nav>
+
+  <!-- HERO -->
+  <section class="tc-hero">
+    <div class="tc-hero-copy">
+      <div class="tc-flame"></div>
+      <div class="tc-kicker">Made to order in the USA</div>
+      <h1>Thermocouples and RTDs for plastics, refractory and general use.</h1>
+      <p>Type J, K and T thermocouples and RTD probes, built to your print and machined to fit the hole you have. Type J, K and T thermocouples are available for quick manufacture, with quick ship on select adjustable thermocouples.</p>
+      <div class="tc-hero-actions">
+        <a class="tc-btn" href="/request-a-quote/">Request a Quote
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+        <a class="tc-btn-plain" href="#configurations">See Configurations</a>
+      </div>
+      <div class="tc-hero-price">Call for pricing</div>
+    </div>
+    <div class="tc-hero-media" aria-hidden="true">
+      <div><img decoding="async" src="/images/T_RTD-Config200-800.jpg" alt=""></div>
+      <div><img decoding="async" src="/images/T_RTD-Config214-814.jpg" alt=""></div>
+      <div><img decoding="async" src="/images/T_RTD-Config225-825-1.jpg" alt=""></div>
+      <div><img decoding="async" src="/images/T_RTD-Config262.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- PROMISES -->
+  <section class="tc-promises">
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">&minus;300&deg;F to 2,300&deg;F</div>
+      <div class="tc-promise-note">Measuring range of our thermocouples, probes and sensors</div>
+    </div>
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">36</div>
+      <div class="tc-promise-note">Standard configurations, most also built as an RTD</div>
+    </div>
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">Same day</div>
+      <div class="tc-promise-note">Quick ship on select adjustable thermocouples in types J, K and T</div>
+    </div>
+    <div class="tc-promise">
+      <div class="tc-flame tc-flame--sm"></div>
+      <div class="tc-promise-stat">Made in USA</div>
+      <div class="tc-promise-note">Every probe and extension manufactured in the United States and shipped nationwide</div>
+    </div>
+  </section>
+
+  <!-- HOW IT'S BUILT -->
+  <section class="tc-split" id="how-to-order">
+    <div class="tc-split-copy">
+      <div class="tc-flame"></div>
+      <div class="tc-kicker">How it's built</div>
+      <h2>A welded tip, machined to fit the bottom of your hole.</h2>
+      <p>Thermocouples are the most widely used temperature sensor: rugged, low-cost and dependable. The hot junction is very small, so you get a point measurement that responds quickly to temperature change.</p>
+      <p>Every probe tip is welded, not brazed, then machined to fit the bottom of a drilled hole unless you specify otherwise. Probe bodies and hose are stainless steel as standard, and lead wire is always stranded, in 20 or 24 gauge depending on the configuration. RTDs are 100 ohm with .00385 ohm/ohm/&deg;C calibration, in two- or three-wire versions.</p>
+      <div class="tc-steps">
+        <div class="tc-step"><div class="tc-step-num">01</div><div class="tc-step-text">Choose a configuration from the list below</div></div>
+        <div class="tc-step"><div class="tc-step-num">02</div><div class="tc-step-text">Pick thermocouple type J, K or T, or an RTD</div></div>
+        <div class="tc-step"><div class="tc-step-num">03</div><div class="tc-step-text">Give probe length, probe outside diameter and lead length</div></div>
+        <div class="tc-step"><div class="tc-step-num">04</div><div class="tc-step-text">Add bend or bayonet details and junction type</div></div>
+      </div>
+      <a class="tc-btn" href="/request-a-quote/" style="width:max-content">Start a Quote
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+    </div>
+    <aside class="tc-split-aside">
+      <h3>What we need to quote you</h3>
+      <ul class="tc-checklist">
+        <li>Quantity</li>
+        <li>Configuration number</li>
+        <li>Type J, K, T or RTD</li>
+        <li>Probe length and outside diameter</li>
+        <li>Lead length</li>
+        <li>Terminal: spade, plug or jack</li>
+        <li>Bend or bayonet details</li>
+        <li>Grounded or ungrounded</li>
+      </ul>
+      <img decoding="async" src="/images/thermocouple-diagram.jpg" alt="Diagram of a thermocouple probe">
+      <small>On the quote form, select the product you need from the Select a Product drop-down. Describe bends using the <a class="tc-link" href="#bend-chart">factory bend chart</a>.</small>
+    </aside>
+  </section>
+
+  <!-- CONFIGURATIONS -->
+  <section id="configurations">
+    <div class="tc-section-head">
+      <div class="tc-flame"></div>
+      <div class="tc-section-head-row">
+        <h2>Standard configurations</h2>
+        <div class="tc-section-head-sub">Filter by probe type and terminal, or search a thermocouple or RTD number.</div>
+        <a class="tc-link" href="/catalog/">Full catalog &rarr;</a>
+      </div>
+    </div>
+    <div class="tc-filters">
+      <div class="tc-filter-group" data-filter="family">
+        <span class="tc-filter-label">Probe type</span>
+        <button class="tc-chip is-active" data-value="all">All</button>
+        <button class="tc-chip" data-value="gp">General Purpose</button>
+        <button class="tc-chip" data-value="fb">Fixed Bayonet</button>
+        <button class="tc-chip" data-value="ub">Universal Bayonet</button>
+        <button class="tc-chip" data-value="nz">Nozzle</button>
+        <button class="tc-chip" data-value="ex">Extruder</button>
+        <button class="tc-chip" data-value="uo">Underbolt</button>
+        <button class="tc-chip" data-value="rf">Refractory MI</button>
+        <button class="tc-chip" data-value="ot">Extensions &amp; Other</button>
+      </div>
+      <div class="tc-filter-group" data-filter="term">
+        <span class="tc-filter-label">Terminal</span>
+        <button class="tc-chip is-active" data-value="all">All</button>
+        <button class="tc-chip" data-value="spade">Spade</button>
+        <button class="tc-chip" data-value="plug">Plug</button>
+        <button class="tc-chip" data-value="jack">Jack</button>
+      </div>
+      <label class="tc-chip-toggle"><input type="checkbox" id="tc-rtd-only"> RTD version available</label>
+      <input class="tc-search" id="tc-config-search" type="search" placeholder="Search e.g. 214 or 814" aria-label="Search configurations">
+      <span class="tc-count" id="tc-config-count" aria-live="polite"></span>
+    </div>
+    <div class="tc-configs" id="tc-configs">
+      <div class="tc-empty" id="tc-config-empty">No configurations match. Clear a filter, or call (800) 633-2962 for a custom probe.</div>
+    </div>
+    <div class="tc-grid-foot"><strong>Discounts may apply.</strong> Call for pricing based on order quantity. Browse by group: <a class="tc-link" href="/plastic-probes-product-line/">plastic probes</a>, <a class="tc-link" href="/refractory-probes-product-line/">refractory probes</a>, <a class="tc-link" href="/extensions-other/">extensions &amp; other</a>.</div>
+  </section>
+
+  <!-- OPTIONS -->
+  <section id="options">
+    <div class="tc-section-head">
+      <div class="tc-flame"></div>
+      <div class="tc-section-head-row">
+        <h2>Options</h2>
+        <div class="tc-section-head-sub">Add to plug, cable or hose configurations.</div>
+      </div>
+    </div>
+    <div class="tc-options" id="tc-options"></div>
+  </section>
+
+  <!-- WIRE TYPES + BEND CHART -->
+  <section class="tc-specs" id="specifications">
+    <div class="tc-specs-col">
+      <div class="tc-flame"></div>
+      <h2>Common thermocouple wire types</h2>
+      <p><strong>ANSI MC96.1</strong></p>
+      <p>Type J, K and T thermocouples are available for quick manufacture. The positive leg of each pair is shown in bold.</p>
+      <div class="tc-scroll">
+      <table class="tc-table tc-table--grid">
+        <thead><tr><th>Type</th><th>Range (&deg;F)</th><th>Materials (+ / &minus;)</th></tr></thead>
+        <tbody>
+          <tr><td>J</td><td>0 to 1,400</td><td><b>Iron</b> / Constantan</td></tr>
+          <tr><td>K</td><td>0 to 2,300</td><td><b>Chromel</b> / Alumel</td></tr>
+          <tr><td>T</td><td>&minus;300 to 500</td><td><b>Copper</b> / Constantan</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3>Voltage&ndash;temperature relationship</h3>
+      <p>A thermocouple's output voltage doesn't rise in a straight line with temperature. The relationship is a polynomial with 5 to 9 terms, so for accurate readings it's usually built into a digital controller or a lookup table. Some older devices use analog filters.</p>
+    </div>
+    <div class="tc-specs-col" id="bend-chart">
+      <div class="tc-flame"></div>
+      <h2>Factory bend chart</h2>
+      <p>Use this chart to describe bend dimensions when you order a thermocouple or RTD.</p>
+      <img decoding="async" src="/images/TC-Bend-Chart.gif" alt="Thermocouple factory bend chart showing bend styles and dimensions">
+    </div>
+  </section>
+
+  <!-- BAYONET SELECTION -->
+  <section class="tc-specs" id="bayonet">
+    <div class="tc-specs-col">
+      <div class="tc-flame"></div>
+      <h2>Bayonet selection table</h2>
+      <p>Find the &ldquo;A&rdquo; dimension for fixed-length bayonet thermocouples (configurations 206&ndash;211) from the hole depth &ldquo;C&rdquo; and your adapter length.</p>
+      <div class="tc-scroll">
+      <table class="tc-table tc-table--grid">
+        <thead>
+          <tr><th rowspan="2">Hole depth C</th><th colspan="3">&ldquo;A&rdquo; with adapter length</th></tr>
+          <tr><th>7/8&Prime;</th><th>1-1/2&Prime;</th><th>2-1/2&Prime;</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1/4&Prime; &ndash; 1/2&Prime;</td><td>1-3/4&Prime;</td><td>2-3/8&Prime;</td><td>3-3/8&Prime;</td></tr>
+          <tr><td>1/2&Prime; &ndash; 1&Prime;</td><td>2&Prime;</td><td>2-5/8&Prime;</td><td>3-5/8&Prime;</td></tr>
+          <tr><td>1&Prime; &ndash; 1-1/2&Prime;</td><td>2-1/2&Prime;</td><td>3-1/8&Prime;</td><td>4-1/8&Prime;</td></tr>
+          <tr><td>1-1/2&Prime; &ndash; 2&Prime;</td><td>3&Prime;</td><td>3-5/8&Prime;</td><td>4-5/8&Prime;</td></tr>
+          <tr><td>2&Prime; &ndash; 2-1/2&Prime;</td><td>3-1/2&Prime;</td><td>4-1/8&Prime;</td><td>5-1/8&Prime;</td></tr>
+          <tr><td>2-1/2&Prime; &ndash; 3&Prime;</td><td>4&Prime;</td><td>4-5/8&Prime;</td><td>5-5/8&Prime;</td></tr>
+          <tr><td>3&Prime; &ndash; 3-1/2&Prime;</td><td>4-1/2&Prime;</td><td>5-1/8&Prime;</td><td>6-1/8&Prime;</td></tr>
+          <tr><td>3-1/2&Prime; &ndash; 4&Prime;</td><td>5&Prime;</td><td>5-5/8&Prime;</td><td>6-5/8&Prime;</td></tr>
+          <tr><td>4&Prime; &ndash; 4-1/2&Prime;</td><td>5-1/2&Prime;</td><td>6-1/8&Prime;</td><td>7-1/8&Prime;</td></tr>
+          <tr><td>4-1/2&Prime; &ndash; 5&Prime;</td><td>6&Prime;</td><td>6-5/8&Prime;</td><td>&mdash;</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="tc-specs-col">
+      <div class="tc-flame"></div>
+      <h2>Measuring a fixed bayonet probe</h2>
+      <p>Fixed bayonet probes have a minimum probe length of 1-3/4&Prime;. Use the diagram to match the &ldquo;A&rdquo; and &ldquo;C&rdquo; dimensions to the table, or follow our step-by-step guide.</p>
+      <img decoding="async" src="/images/ImageforBayonetTypeTcTable.png" alt="Diagram of the A and C dimensions on a fixed bayonet thermocouple">
+      <a class="tc-link" href="/determine-probe-length/">How to determine probe length &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ACCESSORIES -->
+  <section id="accessories">
+    <div class="tc-section-head">
+      <div class="tc-flame"></div>
+      <div class="tc-section-head-row">
+        <h2>Thermocouple accessories</h2>
+        <div class="tc-section-head-sub">Call customer service to order, Monday&ndash;Friday, 7:00 a.m. to 4:30 p.m. Central.</div>
+        <a class="tc-link" href="/accessories/">General accessories &rarr;</a>
+      </div>
+    </div>
+    <div class="tc-accs">
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-StandardConnectors.jpg" alt="Standard thermocouple connectors"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Standard connectors</div>
+          <div class="tc-acc-desc">Quick coupling in the standard industrial size, so they mate with other regular plugs and jacks. Shatterproof, high-impact thermoset plastic with low moisture absorption and good dielectric properties, color-coded to ISA with molded + and &minus; symbols.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Type</th><th>Color</th><th>Male</th><th>Female</th></tr></thead>
+            <tbody>
+              <tr><td>J &middot; Iron/Constantan</td><td><span class="tc-swatch" style="background:#000"></span>Black</td><td>3002-04</td><td>3002-09</td></tr>
+              <tr><td>K &middot; Chromel/Alumel</td><td><span class="tc-swatch" style="background:#f5c400"></span>Yellow</td><td>3002-05</td><td>3002-10</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-MiniConnectors.jpg" alt="Miniature thermocouple connectors"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Miniature connectors</div>
+          <div class="tc-acc-desc">For fine wire and small-diameter probes, accepting .001&Prime; wire up to 20 gauge. Polarized pins prevent mismating. Glass-filled thermoset case, useful to 400&deg;F, with a removable cap and strain-relief bushing.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Type</th><th>Color</th><th>Male</th><th>Female</th></tr></thead>
+            <tbody>
+              <tr><td>J &middot; Iron/Constantan</td><td><span class="tc-swatch" style="background:#000"></span>Black</td><td>3002-14</td><td>3003-00</td></tr>
+              <tr><td>K &middot; Chromel/Alumel</td><td><span class="tc-swatch" style="background:#f5c400"></span>Yellow</td><td>3002-15</td><td>3003-01</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-StandPanelJack.jpg" alt="Standard panel jack"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Standard panel jack</div>
+          <div class="tc-acc-desc">Mounts individually in a 1-1/8&Prime; hole (a standard 3/4&Prime; conduit knockout), installed entirely from the front. Nylon case rated to 400&deg;F; wires attach with screws.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Type</th><th>Color</th><th>Catalog #</th></tr></thead>
+            <tbody><tr><td>J &middot; Iron/Constantan</td><td><span class="tc-swatch" style="background:#000"></span>Black</td><td>5007-07</td></tr></tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-PreassemPanelJacks.jpg" alt="Preassembled six-circuit panel jacks"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Preassembled panel jacks</div>
+          <div class="tc-acc-desc">Standard size with six circuits, type and circuit number marked on the front. All wiring and installation from the front of the panel. Panel cutout 4-5/16&Prime; &times; 1-1/4&Prime;.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Type</th><th>Color</th><th>Catalog #</th></tr></thead>
+            <tbody>
+              <tr><td>J &middot; Iron/Constantan</td><td><span class="tc-swatch" style="background:#000"></span>Black</td><td>3003-13</td></tr>
+              <tr><td>K &middot; Chromel/Alumel</td><td><span class="tc-swatch" style="background:#f5c400"></span>Yellow</td><td>3003-14</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-BayonetAdapter.jpg" alt="Bayonet adapter"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Bayonet adapters</div>
+          <div class="tc-acc-desc">Mating parts for every bayonet probe: configurations 206&ndash;215, 250 and 806&ndash;815. See the <a class="tc-link" href="#bayonet">selection table</a> for fixed-length probes.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Length</th><th>Thread</th><th>Catalog #</th></tr></thead>
+            <tbody>
+              <tr><td>7/8&Prime; (22.2mm)</td><td>1/8-27 NPT</td><td>2015-10</td></tr>
+              <tr><td>7/8&Prime; (22.2mm)</td><td>3/8-24</td><td>2015-11</td></tr>
+              <tr><td>1-1/2&Prime; (34.9mm)</td><td>1/8-27 NPT</td><td>2015-12</td></tr>
+              <tr><td>1-1/2&Prime; (34.9mm)</td><td>3/8-24</td><td>2015-13</td></tr>
+              <tr><td>2-1/2&Prime; (63.5mm)</td><td>1/8-27 NPT</td><td>2015-14</td></tr>
+              <tr><td>2-1/2&Prime; (63.5mm)</td><td>3/8-24</td><td>2015-15</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-CompFittings.jpg" alt="Compression fittings"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Compression fittings</div>
+          <div class="tc-acc-desc">Adjustable adapters for installing sheathed sensors in pipes or tanks. Tightening the cap squeezes the ferrule permanently around the sheath; the assembly then threads into place for a torque-free, leak-proof seal.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Tube dia.</th><th>NPT</th><th>Material</th><th>Catalog #</th></tr></thead>
+            <tbody>
+              <tr><td>.125</td><td>1/8</td><td>Brass</td><td>3004-04</td></tr>
+              <tr><td>.188</td><td>1/8</td><td>Brass</td><td>3004-05</td></tr>
+              <tr><td>.250</td><td>1/8</td><td>Brass</td><td>3004-06</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-StrainReliefClamp.jpg" alt="Strain relief clamp"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Strain relief clamp</div>
+          <div class="tc-acc-desc">For use with standard connectors on thermocouples and RTDs.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Catalog #</th></tr></thead>
+            <tbody><tr><td>3028-13</td></tr></tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="tc-acc">
+        <div class="tc-acc-img"><img decoding="async" src="/images/Acc-ThermocoupleWire.jpg" alt="Thermocouple wire"></div>
+        <div class="tc-acc-body">
+          <div class="tc-acc-name">Thermocouple wire</div>
+          <div class="tc-acc-desc"><strong>Standard grade</strong> meets or exceeds ISA accuracy; footage includes both legs. For runs over 20&ndash;30 feet, use <strong>extension grade</strong> (JX, KX): larger, more heavily insulated wire that matches standard-grade accuracy up to 400&deg;F. Call for pricing.</div>
+          <div class="tc-scroll"><table class="tc-table tc-table--grid">
+            <thead><tr><th>Type</th><th>GA</th><th>Conductor</th><th>Insulation</th><th>Size</th><th>Catalog #</th></tr></thead>
+            <tbody>
+              <tr><td>J</td><td>16</td><td>Stranded</td><td>Glass braid</td><td>.100 &times; .140</td><td>3006-03</td></tr>
+              <tr><td>J</td><td>20</td><td>Solid</td><td>Glass braid</td><td>.065 &times; .115</td><td>3006-04</td></tr>
+              <tr><td>JX</td><td>16</td><td>Solid</td><td>Polyvinyl</td><td>.121 &times; .202</td><td>3009-09</td></tr>
+              <tr><td>JX</td><td>20</td><td>Solid</td><td>Polyvinyl</td><td>.102 &times; .164</td><td>3009-12</td></tr>
+              <tr><td>KX</td><td>20</td><td>Solid</td><td>Polyvinyl</td><td>.102 &times; .164</td><td>3009-19</td></tr>
+            </tbody>
+          </table></div>
+          <div class="tc-table-note">ISA colors &mdash; Iron/Constantan: red (&minus;), white (+), brown overall. Chromel/Alumel: red (&minus;), yellow (+), brown overall. Insulation limits &mdash; glass braid 900&deg;F continuous, 1000&deg;F momentary; polyvinyl 221&deg;F.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COLOR CODES -->
+  <section id="color-codes">
+    <div class="tc-section-head">
+      <div class="tc-flame"></div>
+      <div class="tc-section-head-row">
+        <h2>Color codes and characteristics</h2>
+        <div class="tc-section-head-sub">Codes K, V, T, J, E, N, R, S, B, U, W, W5 and W3 across the United States, United Kingdom, Germany, Japan and France.</div>
+      </div>
+    </div>
+    <div class="tc-codes">
+      <img decoding="async" src="/images/TC-ColorCodes-1.png" alt="Thermocouple color code chart by country, part 1">
+      <img decoding="async" src="/images/TC-ColorCodes-2.png" alt="Thermocouple color code chart by country, part 2">
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="tc-resources">
+    <div class="tc-resource">
+      <div class="tc-eyebrow">Reading</div>
+      <div class="tc-resource-title">From the blog</div>
+      <ul class="tc-resource-list">
+        <li><a href="/thermocouple-junctions-their-importance">Thermocouple junctions and their importance</a></li>
+        <li><a href="/determine-probe-length/">How to determine the probe length of a fixed bayonet thermocouple</a></li>
+        <li><a href="/how-do-you-tell-a-thermocouple-from-and-rtd/">How do you tell a thermocouple from an RTD?</a></li>
+      </ul>
+    </div>
+    <div class="tc-resource">
+      <div class="tc-eyebrow">Browse</div>
+      <div class="tc-resource-title">Configurations by group</div>
+      <ul class="tc-resource-list">
+        <li><a href="/plastic-probes-product-line/">Plastic probes</a></li>
+        <li><a href="/refractory-probes-product-line/">Refractory probes</a></li>
+        <li><a href="/extensions-other/">Thermocouple extensions &amp; other</a></li>
+        <li><a href="/all-thermocouple-rtd-configurations/">All configurations</a></li>
+      </ul>
+    </div>
+    <div class="tc-resource">
+      <div class="tc-eyebrow">Download</div>
+      <div class="tc-resource-title">2024 Product Catalog</div>
+      <div class="tc-resource-desc">Every thermocouple and RTD configuration and accessory alongside the rest of the line, in one PDF.</div>
+      <a class="tc-resource-cta" href="/catalog/">Download PDF &rarr;</a>
+    </div>
+  </section>
+
+  <!-- POSTER CTA -->
+  <section class="tc-poster">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div class="tc-flame"></div>
+      <div class="tc-poster-kicker">Request a quote</div>
+      <div class="tc-poster-title">Tell us the hole depth. We'll build the probe.</div>
+      <div class="tc-poster-note">Questions? Email <a href="mailto:sales@thermalcorp.com" style="color:#fff">sales@thermalcorp.com</a> or use the chat at the bottom right of the page.</div>
+    </div>
+    <div class="tc-poster-actions">
+      <a class="tc-btn tc-btn--inverse" href="/request-a-quote/">Request a Quote
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <a class="tc-btn-plain tc-btn-plain--inverse" href="tel:8006332962">Call (800) 633-2962</a>
+    </div>
+  </section>
+
+</main>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="tc-year">2026</span> Thermal Corporation. All rights reserved.</p>
+  </footer>
+
+  <script src="/assets/js/header.js"></script>
+  <script src="/assets/js/thermocouples-rtds.js"></script>
+</body>
+</html>
