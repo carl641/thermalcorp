@@ -56,7 +56,7 @@
 /* ---------- Grid ---------- */
 #tco-order .tco-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
 #tco-order .tco-col{min-width:0;display:flex;flex-direction:column;gap:22px}
-#tco-order .tco-sheet{position:sticky;top:16px;min-width:0}
+#tco-order .tco-sheet{position:sticky;top:168px;min-width:0}
 
 /* ---------- Steps ---------- */
 #tco-order .tco-step{background:var(--tco-surface);border:1px solid var(--tco-line);border-radius:var(--tco-radius);box-shadow:var(--tco-shadow)}

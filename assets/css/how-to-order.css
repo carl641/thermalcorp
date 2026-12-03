@@ -101,9 +101,9 @@
   }
 
   /* Menu anchor targets: #faq, #how-to-place-an-order, #terms-and-conditions.
-     Raise this value if your sticky header is taller. */
+     Added on top of the sticky header offset set in header.css. */
   .tc-order section[id],
-  .tc-order li[id] { scroll-margin-top: 120px; }
+  .tc-order li[id] { scroll-margin-top: 32px; }
 
   /* Buttons */
   .tc-order .tc-ord-button {
