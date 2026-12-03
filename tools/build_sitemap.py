@@ -13,7 +13,6 @@ BASE = "https://thermalcorporation.com"
 
 # Pages left out of the sitemap.
 EXCLUDE = {
-    "microsoft-toolkit-for-windows-10",  # spam post carried over from the WordPress site
     "tools",
 }
 
