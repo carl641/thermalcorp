@@ -9,9 +9,16 @@
     font-family: "Archivo", system-ui, sans-serif;
     color: var(--tc-ink);
     background: #fff;
-    position: relative;
+    position: -webkit-sticky;
+    position: sticky; /* header stays pinned to the top while scrolling */
+    top: 0;
     z-index: 9999; /* stays above most theme content */
   }
+  /* Keep #anchor targets from landing underneath the sticky header */
+  html { scroll-padding-top: 160px; }
+  @media (max-width: 960px) { html { scroll-padding-top: 120px; } }
+  @media (max-width: 560px) { html { scroll-padding-top: 80px; } }
+  #tc-header a[href^="tel:"]:hover { text-decoration: underline; text-underline-offset: 3px; }
   #tc-header, #tc-header * { box-sizing: border-box; }
   #tc-header a { color: inherit; text-decoration: none; }
   #tc-header ul { margin: 0; padding: 0; list-style: none; }
@@ -97,7 +104,7 @@
     grid-template-columns: 1fr 1fr 1fr 320px;
     background: #fff; border-bottom: 2px solid var(--tc-ink);
     box-shadow: 0 12px 24px rgba(32, 30, 29, 0.12);
-    max-height: 80vh; overflow-y: auto;
+    max-height: calc(100vh - 160px); overflow-y: auto;
   }
   #tc-header .tc-nav-group.tc-open .tc-mega { display: grid; }
 

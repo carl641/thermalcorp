@@ -186,7 +186,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 FOOTER = (pathlib.Path(__file__).with_name('footer.html')).read_text().rstrip('\n')
 
 def page(title, desc, body, css_files=(), js_files=(), extra_head=''):
-    css = '\n'.join(f'  <link rel="stylesheet" href="{c}">' for c in ('/assets/css/base.css', '/assets/css/header.css?v=3', '/assets/css/footer.css', *css_files))
+    css = '\n'.join(f'  <link rel="stylesheet" href="{c}">' for c in ('/assets/css/base.css', '/assets/css/header.css?v=4', '/assets/css/footer.css', *css_files))
     js = '\n'.join(f'  <script src="{j}"></script>' for j in ('/assets/js/header.js', *js_files))
     meta = f'\n  <meta name="description" content="{htmlmod.escape(desc, quote=True)}">' if desc else ''
     return f"""<!DOCTYPE html>
