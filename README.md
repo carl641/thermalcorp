@@ -55,6 +55,5 @@ Then open http://localhost:8080/.
 
 - `images/BandHeaterSpecs.png`, `images/TC-ColorCodes-1.png` and `images/TC-ColorCodes-2.png` are missing on the original site too (404). The pages already point at these paths, so you can add the files to `images/`.
 - Some blog posts link to old thermalcorporation.com pages with no equivalent here (for example `/contact/` and `/request-a-quote`). Those links still point at the live site.
-- `/microsoft-toolkit-for-windows-10/` is a spam post carried over from the WordPress site. It is left out of `sitemap.xml`; delete it if it is not wanted.
 - `/contact/` and `/quote-request/` embed Jotform forms (251264105006039 and 251263937496165).
 - The order form submits to Jotform (`submit.jotform.com`), the same as the original.
