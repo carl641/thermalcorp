@@ -33,13 +33,14 @@
   /* ── Main bar ── */
   /* 2px ink rule under the menu, matching the content section borders.
      The mega panels and mobile drawer sit over it (top: 100%). */
-  #tc-header.tc-site-header { border-bottom: 2px solid var(--tc-ink, #201e1d) !important; }
+  #tc-header.tc-site-header { border-bottom: 0 !important; }
   #tc-header .tc-main-bar {
     display: flex; flex-wrap: nowrap; align-items: stretch;
     height: clamp(64px, 9vw, 104px);
     padding: 0 clamp(12px, 3vw, 64px);
     gap: clamp(8px, 2vw, 24px);
     background: #fff;
+    border-bottom: 2px solid var(--tc-ink, #201e1d) !important;
   }
 
   #tc-header .tc-brand { display: flex; align-items: center; flex-shrink: 0; }
