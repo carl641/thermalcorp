@@ -220,10 +220,34 @@ def meta_of(h):
     d = re.search(r'<meta name="description" content="([^"]*)"', h)
     return title, htmlmod.unescape(d.group(1)) if d else ''
 
+# SEO page titles: the WordPress export ends titles in the placeholder
+# site name ("My WordPress"), so pages get their own descriptive titles.
+PAGE_TITLES = {
+ 'accessories': 'Heater Accessories, Connectors &amp; Lead Wire | Thermal Corporation',
+ 'order-form': 'Order Industrial Heaters &amp; Sensors Online | Thermal Corporation',
+ 'thermocouples-rtds': 'Thermocouples &amp; RTDs, Made in the USA | Thermal Corporation',
+ 'industries': 'Industries We Serve: Plastics, Packaging &amp; More | Thermal Corporation',
+ 'sizing-watt-density': 'Heater Sizing &amp; Watt Density Guide | Thermal Corporation',
+ 'cartridge-heaters': 'Swaged Cartridge Heaters, Made in the USA | Thermal Corporation',
+ 'strip-heaters': 'Mica Strip Heaters for Platens &amp; Dies | Thermal Corporation',
+ 'termination-lead-options': 'Heater Termination &amp; Lead Options | Thermal Corporation',
+ 'company': 'Company: Heater Manufacturer Since 1969 | Thermal Corporation',
+ 'mica-band-heaters': 'Mica Band Heaters for Barrels &amp; Nozzles | Thermal Corporation',
+ 'thermocouple-rtd-reference': 'Thermocouple Color Codes &amp; RTD Reference | Thermal Corporation',
+ 'products': 'Industrial Heaters, Sensors &amp; Controls | Thermal Corporation',
+ 'resources': 'Heater Resources, Guides &amp; Ordering Help | Thermal Corporation',
+ 'rectangular-band-heaters': 'Rectangular Band Heaters for Dies &amp; Molds | Thermal Corporation',
+ 'how-to-order': 'How to Order Heaters &amp; Sensors | Thermal Corporation',
+ 'about': 'About Us: U.S. Heater Manufacturer Since 1969 | Thermal Corporation',
+ 'ceramic-band-heaters': 'Ceramic Band Heaters for Extruder Barrels | Thermal Corporation',
+ 'faq': 'FAQ: Ordering, Terms &amp; Heater Questions | Thermal Corporation',
+}
+
 # ---------------------------------------------------------------- pages
 for slug in PAGES:
     h = read(f'{slug}.html')
     title, desc = meta_of(h)
+    title = PAGE_TITLES.get(slug, re.sub(r'My WordPress', 'Thermal Corporation', title))
     m, _ = mask(h)
     main = m[m.find('id="content"'):m.find('id="site-footer"')]
     wid = re.search(r'elementor-element-(\w+) elementor-widget elementor-widget-html', main).group(1)
